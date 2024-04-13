@@ -13,6 +13,6 @@ This wiki page aims to provide guidance on working with nodes in LSCherry and ut
 ## Disclaimer
 
 This project is undertaken solely for educational and research purposes, focusing on the exploration of toon shading techniques as implemented in the game (All the games in the index of contents). 
-It is important to note that the textures and objects provided in the test folder are the property of their respective owners, as specified within the GitHub repository. Any **commercial** use or **reproduction** of these assets without proper authorization from the rightful owner(s) is strictly prohibited.
+It is important to note that the textures and objects provided in the [test folder](https://github.com/lvoxx/LSCherry/tree/main/test) are the property of their respective owners, as specified within the GitHub repository. Any **commercial** use or **reproduction** of these assets without proper authorization from the rightful owner(s) is strictly prohibited.
 
 This disclaimer emphasizes the educational nature of the project and clarifies that it does not grant permission for commercial use of the materials contained within the associated GitHub repository without prior consent from the appropriate owner(s).
