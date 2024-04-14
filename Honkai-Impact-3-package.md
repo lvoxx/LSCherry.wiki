@@ -5,7 +5,7 @@ The materials in Honkai Impact 3 consist of corresponding parts for each object:
 - Weapon
 - Eyes
 - Emoji
-- Stigmata (Kiana back or something else with ends with _back)
+- Stigmata (Kiana back or something else ends with _back)
 
 Among them, there are special textures:
 - Lightmap: used for color logic such as color layering assignments, editing ramps, special masks for highlights, etc.
