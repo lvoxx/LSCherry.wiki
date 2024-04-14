@@ -83,7 +83,7 @@ Remember to change the shading mode.
 
 ![Screenshot 2024-04-14 175104](https://github.com/lvoxx/LSCherry/assets/95278222/140b84ce-6006-4e61-9bf3-10df06e9679d)
 
-3. Assign Geo modify to the object and adjust the ratio and max thickess you want to.
+3. Assign Geo modify to the object and adjust the ratio and max thickess you want to.</br>
 Example:
    * Ratio: 0.0009
    * Max Outline Thickness: 0.0008
