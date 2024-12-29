@@ -6,14 +6,16 @@ LSCherry supports a variety of shading scenarios. Within a team, there are deman
 LSCherry is open source. It is a framework used in Lvoxx projects and consistently undergoes quality assurance over time.
 ## What We Mean by "Cherry"
 The term "Cherry" has different meanings depending on the context. It can refer to the LSCherry Framework project, which is where it all began. Over time, other Cherry projects have been built on top of the LSCherry Framework. Most often, when people mention "Cherry," they are referring to the entire ecosystem of LSCherry projects. This reference documentation focuses on the foundation: the LSCherry Framework itself.
+
 * > LSCherry
 * > Cherry-BPotato
 * > Cherry-OSL
 * > Cherry-Comic
-* > Cherry-<external buildin>
+* > Cherry- ... and more
 
 The LSCherry Framework is divided into multiple modules, and projects can select the modules that fit their needs. At the core of the framework are modules within the core container, including the configuration model and the SnapPuzzle mechanism. Additionally, the LSCherry Framework provides foundational support for various types of shading, including pattern, procedural material, composition, environment, and game built-in shading, as well as cel shading. It also includes LSCherry Core (Dot), a shading framework based on Phong (N dot L-vector), and, in parallel, LSCherry Game Built-In and Simple Procedural Material.
 ## History of LSCherry
+The initial version of LSCherry was created around July 2023, based on the custom toon shading framework of aVersionOfReality. It featured several custom ramp functions and basic toon shading capabilities aligned with the features available in Blender 3.0 and 3.1. During this period, LSCherry was able to fulfill the requirements for custom toon shading but still had several shortcomings in terms of user experience and functionality synchronization when combined with various types of toon shading. The final version supported during this phase was LSCherry 105.
 
 ## Design Philosophy
 
