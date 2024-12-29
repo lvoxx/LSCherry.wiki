@@ -18,7 +18,17 @@ The LSCherry Framework is divided into multiple modules, and projects can select
 The initial version of LSCherry was created around July 2023, based on the custom toon shading framework of aVersionOfReality. It featured several custom ramp functions and basic toon shading capabilities aligned with the features available in Blender 3.0 and 3.1. During this period, LSCherry was able to fulfill the requirements for custom toon shading but still had several shortcomings in terms of user experience and functionality synchronization when combined with various types of toon shading. The final version supported during this phase was LSCherry 105.
 By version LSCherry 1.0.0, all features were built with a focus on modular assembly and functional node distribution.
 ## Design Philosophy
+When exploring a framework, it is essential not only to know what it does but also to understand the principles it adheres to. Below are the core principles of the LSCherry Framework:
 
+- **Provide choices at every level.** LSCherry allows you to defer design decisions until they are truly necessary. For example, you can switch between core and dot functionality through Geometry nodes without altering shading logic.
+
+- **Accommodate diverse perspectives.** LSCherry embraces flexibility and does not impose a rigid approach. It supports a wide range of shading requirements with different perspectives.
+
+- **Maintain strong backward compatibility.** The development of LSCherry is carefully managed to minimize breaking changes between versions. LSCherry supports a carefully selected range of Blender versions and third-party libraries to help sustain applications and libraries dependent on it.
+
+- **Focus on Shading Flow.** The LSCherry team dedicates significant time and effort to creating intuitive and robust nodes that remain reliable across multiple versions and years.
+
+- **Set high standards for node quality.** The LSCherry Framework places a strong emphasis on providing meaningful, comprehensive, and accurate documentation. It is one of the few projects with a clean code structure, free from circular dependencies between packages.
 ## Getting Started
 
 # Core Technologies
