@@ -39,8 +39,8 @@ For usage guidance or troubleshooting and debugging questions, we recommend usin
 If you already have a solution or a suggested fix, you can submit a pull request on GitHub. However, please note that for all but the simplest issues, we expect a ticket to be created in the issue tracker, where discussions can take place and leave a record for future reference.
 
 ## Getting Started
-If you are new to LSCherry, you might want to start using the LSCherryFramework by creating a shader based on LSCherry. LSCherry provides a quick (and guided) way to create a render-ready application based on LSCherry. It is built on the LSCherry Framework, prioritizing configuration-based workflows and designed to help you get started as quickly as possible.
+If you are new to LSCherry, you might want to start using the LSCherry Framework by creating a shader based on LSCherry. LSCherry provides a quick (and guided) way to create a render-ready application based on LSCherry. It is built on the LSCherry Framework, prioritizing configuration-based workflows and designed to help you get started as quickly as possible.
 
 You can use **Make Toon** to create a basic project or follow one of the "Getting Started" guides, such as **Getting Started Genshin Shading**. These guides are easier to grasp, task-focused, and most of them are based on LSCherry. They also include other projects from the LSCherry ecosystem that you might consider when addressing a specific problem.
 
-# Core Technologies
+# Core Structure
