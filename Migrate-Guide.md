@@ -8,6 +8,23 @@ Due to the stability requirements across Blender versions, we have decided not t
 
 # Where should i go ?
 1. Version 1.x.x
-* Migrate v1.0.0 -> v1.0.1
-* Migrate v1.0.1 -> v1.0.2
+* [Migrate v1.0.0 -> v1.0.1](https://github.com/lvoxx/LSCherry/wiki/Migrate-Guide#V100---V101)
+* [Migrate v1.0.1 -> v1.0.2](https://github.com/lvoxx/LSCherry/wiki/Migrate-Guide#V101---V102)
 2. Version 2.x.x
+
+# Migrate
+## v1.0.0 -> v1.0.1
+Changed names:
+- Metal Ramp -> Metal Ramp Builder
+- Init Face Ramp -> Faceramp Builder
+- Init Nose Ramp -> Noseramp Builder
+- Build Metalramp -> Metalramp
+## v1.0.1 -> v1.0.2
+Added Factor socket:
+- Add HightLight From LightMap
+- Add HightLight From SphereMap
+- Add Toon Highlight
+- Add Random Toon Highlight
+- Add Highlight
+- Add Tint V-Body
+- Add Frequent Hair Highlight
