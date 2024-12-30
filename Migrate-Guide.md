@@ -8,12 +8,12 @@ Due to the stability requirements across Blender versions, we have decided not t
 
 # Migrate
 ## v1.0.0 -> v1.0.1
-Changed names:
+**Changed names:**
 - Metal Ramp -> Metal Ramp Builder
 - Init Face Ramp -> Faceramp Builder
 - Init Nose Ramp -> Noseramp Builder
 ## v1.0.1 -> v1.0.2
-Added Factor socket:
+**Added Factor socket:**
 - Add HightLight From LightMap
 - Add HightLight From SphereMap
 - Add Toon Highlight
@@ -22,12 +22,14 @@ Added Factor socket:
 - Add Tint V-Body
 - Add Frequent Hair Highlight
 
-Changed World Color Enable default to 0:
+**Changed World Color Enable default to 0:**
 - Make Toon
 - LSCherry Main Controller
 
-How to update World Color Enable socket in Make Toon ?
+**How to update World Color Enable socket in Make Toon ?**
+
 Here how to set the socket back to 0, which is the same behavior on v1.0.1
+
 	import bpy
 	
 	# Define the node group name and property to modify
