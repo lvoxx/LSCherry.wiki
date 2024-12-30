@@ -9,6 +9,7 @@ This wiki page aims to provide guidance on working with nodes in LSCherry and ut
 2. [Genshin Impact build-in package](https://github.com/lvoxx/LSCherry/wiki/Genshin-Impact-package)
 3. [Honkai Impact 3 build-in package](https://github.com/lvoxx/LSCherry/wiki/Honkai-Impact-3-package)
 4. [Honkai Star Rail build-in package](https://github.com/lvoxx/LSCherry/wiki/Honkai-Star-Rail-package)
+5. [Migrate Guide](https://github.com/lvoxx/LSCherry/wiki/Migrate-Guide)
 
 ## Disclaimer
 
