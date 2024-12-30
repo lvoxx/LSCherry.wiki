@@ -32,8 +32,8 @@ How to update World Color Enable socket in Make Toon ?
 	import bpy
 	
 	# Define the node group name and property to modify
-	NODE_GROUP_NAME = "Toon"
-	PROPERTY_NAME = "WorldColor Enable"
+	NODE_GROUP_NAME = "Make Toon"
+	PROPERTY_NAME = "World Color Enable"
 	NEW_VALUE = 0  # Change value to 0
 	
 	# Iterate through all materials
