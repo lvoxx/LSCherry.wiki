@@ -27,7 +27,7 @@ Changed World Color Enable default to 0:
 - LSCherry Main Controller
 
 How to update World Color Enable socket in Make Toon ?
-
+Here how to set the socket back to 0, which is the same behavior on v1.0.1
 	import bpy
 	
 	# Define the node group name and property to modify
