@@ -12,7 +12,6 @@ Changed names:
 - Metal Ramp -> Metal Ramp Builder
 - Init Face Ramp -> Faceramp Builder
 - Init Nose Ramp -> Noseramp Builder
-- Build Metalramp -> Metalramp
 ## v1.0.1 -> v1.0.2
 Added Factor socket:
 - Add HightLight From LightMap
