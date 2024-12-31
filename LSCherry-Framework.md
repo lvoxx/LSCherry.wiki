@@ -59,18 +59,26 @@ This is one of the key cores of LSCherry, equivalent to Blender's Principled BSD
 
 ![image](https://github.com/user-attachments/assets/898deec1-4b05-47c4-916b-46ad39467960)
 
+***
+
 ### Core
-**Base Color**: The basic color (texture) of the object. The default is red.  
+**Base Color**: The basic color (texture) of the object. The default is red.
+
 **Shadow Color(1)**: The shadow color, representing the darker part of the toon. The default is #750000 (similar to Crimson).  
 
 > **Note**: This color is independent of the environment. When World Color is enabled, the color will be blended according to the mechanism. The default final color is calculated as:  
   **Final Color** = Combine((R-base + R-blend) / 2, (G-base + G-blend) / 2, (B-base + B-blend) / 2).  
 
-**SSS Color(2)**: The transition color between the light ramp and the dark ramp, similar to Subsurface Scattering. The default is #E06600 (similar to Orange).  
+**SSS Color(2)**: The transition color between the light ramp and the dark ramp, similar to [Subsurface Scattering](https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/sss.html). The default is #E06600 (similar to Orange).
+
 **Rim Color(2)**: The color separating the object from the environment. The default is white.
+
+***
 
 ### DOT
 **Back Color(2)**: This section can only be used in combination with the geometry modifier **Core.LSCherryProvider**. It allows controlling Rim Light based on a vector, which can be either the Sun or an Axis object.  
+
+***
 
 ### General
 **Rim Strength**: Controls the intensity of the rim light effect.
@@ -91,6 +99,8 @@ This is one of the key cores of LSCherry, equivalent to Blender's Principled BSD
 
 **Emission**:
 Sets the color of the emission effect. If black, the emission is disabled.
+Learn more: 
+> [Emission node](https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/emission.html)
 
 **Emission Strength**:
 Determines the brightness of the emission.
@@ -111,7 +121,25 @@ Configures the default normal mapping. Use it for additional normal map blending
 This section allows detailed control of normal mapping. Additional options may appear based on connected nodes.
 * Default: bluey-purple colours or #8080FF
 
+Learn more:
+> [Normal Map Node](https://docs.blender.org/manual/en/latest/render/shader_nodes/vector/normal_map.html)
+> [Introduction to normal maps (bump mapping)](https://docs.unity3d.com/Manual/StandardShaderMaterialParameterNormalMap.html)
+
+***
+
 ### Styles
+Ramp Style allows adjusting the shading of the ramp using three nodes: Toon Style, SSS Style, and Back Style. The inputs of the nodes are marked as normal but are not actually normal because Blender currently does not allow input sockets to be of a Map type. It is recommended to **manually input a value into the socket** instead of dragging and connecting it to avoid rendering errors in Blender.
+
+![image](https://github.com/user-attachments/assets/f8b210ae-d2f8-4341-992b-4dbec7fad25e)
+
+To override a Style later, connect a corresponding Style node in front of it.
+![image](https://github.com/user-attachments/assets/72259b77-c8e8-439d-a2bf-3cedd10c91d9)
+
+**Toon Style**
+
+**SSS Style**
+
+**Back Style**
 
 ### Others
 
