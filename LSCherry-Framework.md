@@ -44,3 +44,10 @@ If you are new to LSCherry, you might want to start using the LSCherry Framework
 You can use **Make Toon** to create a basic project or follow one of the "Getting Started" guides, such as **Getting Started Genshin Shading**. These guides are easier to grasp, task-focused, and most of them are based on LSCherry. They also include other projects from the LSCherry ecosystem that you might consider when addressing a specific problem.
 
 # Core Structure
+The core of LSCherry lies in Make Toon (Eevee) and Ray Toon (Cycles). All its main operations revolve around one of these nodes, except for nodes specifically designated for transparency, emission, or special cores. The main processing flow of LSCherry is single-threaded, accompanied by its associated configurations.
+
+It starts with textures (either RGB or procedural). For special game shading, built-in packages will intervene, integrating with the Style Ramp and Global Config. Finally, it combines with post-production to create special effects without relying on shading mechanics.
+
+![image](https://github.com/user-attachments/assets/bf26e5f1-4eb9-43e4-b831-d1e0b9ab96a8)
+
+In the future, there will be an addon to support global configuration, making it easier to synchronize shading.
