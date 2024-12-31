@@ -77,5 +77,5 @@ This is one of the key cores of LSCherry, equivalent to Blender's Principled BSD
 ## Custom Ramp
 
 # Note:
-(1): To temporarily disable this socket, set the color to **white**.
-(2): To temporarily disable this socket, set the color to **black**.
+1. To temporarily disable this socket, set the color to **white**.
+2. To temporarily disable this socket, set the color to **black**.
