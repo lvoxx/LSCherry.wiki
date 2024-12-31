@@ -41,7 +41,7 @@ If you already have a solution or a suggested fix, you can submit a pull request
 ## Getting Started
 If you are new to LSCherry, you might want to start using the LSCherry Framework by creating a shader based on LSCherry. LSCherry provides a quick (and guided) way to create a render-ready application based on LSCherry. It is built on the LSCherry Framework, prioritizing configuration-based workflows and designed to help you get started as quickly as possible.
 
-You can use **Make Toon** to create a basic project or follow one of the "Getting Started" guides, such as **Getting Started Genshin Shading**. These guides are easier to grasp, task-focused, and most of them are based on LSCherry. They also include other projects from the LSCherry ecosystem that you might consider when addressing a specific problem.
+You can use **Make Toon** to create a basic project or follow one of the "How to use this ?" guides, such as **Getting Started Genshin Shading**. These guides are easier to grasp, task-focused, and most of them are based on LSCherry. They also include other projects from the LSCherry ecosystem that you might consider when addressing a specific problem.
 
 # Core Structure
 The core of LSCherry lies in Make Toon (Eevee) and Ray Toon (Cycles). All its main operations revolve around one of these nodes, except for nodes specifically designated for transparency, emission, or special cores. The main processing flow of LSCherry is single-threaded, accompanied by its associated configurations.
@@ -51,3 +51,31 @@ It starts with textures (either RGB or procedural). For special game shading, bu
 ![image](https://github.com/user-attachments/assets/bf26e5f1-4eb9-43e4-b831-d1e0b9ab96a8)
 
 In the future, there will be an addon to support global configuration, making it easier to synchronize shading.
+
+# How to use this ?
+## Make Toon
+This is one of the key cores of LSCherry, equivalent to Blender's Principled BSDF when starting a material. You can adjust the sockets in this node to create basic shading as needed.
+### Core
+- **Base Color**: The basic color (texture) of the object. The default is red.  
+- **Shadow Color(1)**: The shadow color, representing the darker part of the toon. The default is #750000 (similar to Crimson).  
+
+> **Note**: This color is independent of the environment. When World Color is enabled, the color will be blended according to the mechanism. The default final color is calculated as:  
+  **Final Color** = Combine((R-base + R-blend) / 2, (G-base + G-blend) / 2, (B-base + B-blend) / 2).  
+
+- **SSS Color(2)**: The transition color between the light ramp and the dark ramp, similar to Subsurface Scattering. The default is #E06600 (similar to Orange).  
+- **Rim Color(2)**: The color separating the object from the environment. The default is white.  
+### DOT
+**Back Color(2)**: This section can only be used in combination with the geometry modifier **Core.LSCherryProvider**. It allows controlling Rim Light based on a vector, which can be either the Sun or an Axis object.  
+
+
+
+![image](https://github.com/user-attachments/assets/b76d6ebf-1b8a-49a0-92fd-a8f815c51ac8)
+
+## Ray Toon
+## Other Core
+## Ramp Style
+## Custom Ramp
+
+# Note:
+(1): To temporarily disable this socket, set the color to **white**.
+(2): To temporarily disable this socket, set the color to **black**.
