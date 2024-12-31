@@ -53,23 +53,69 @@ It starts with textures (either RGB or procedural). For special game shading, bu
 In the future, there will be an addon to support global configuration, making it easier to synchronize shading.
 
 # How to use this ?
+
 ## Make Toon
 This is one of the key cores of LSCherry, equivalent to Blender's Principled BSDF when starting a material. You can adjust the sockets in this node to create basic shading as needed.
+
+![image](https://github.com/user-attachments/assets/898deec1-4b05-47c4-916b-46ad39467960)
+
 ### Core
-- **Base Color**: The basic color (texture) of the object. The default is red.  
-- **Shadow Color(1)**: The shadow color, representing the darker part of the toon. The default is #750000 (similar to Crimson).  
+**Base Color**: The basic color (texture) of the object. The default is red.  
+**Shadow Color(1)**: The shadow color, representing the darker part of the toon. The default is #750000 (similar to Crimson).  
 
 > **Note**: This color is independent of the environment. When World Color is enabled, the color will be blended according to the mechanism. The default final color is calculated as:  
   **Final Color** = Combine((R-base + R-blend) / 2, (G-base + G-blend) / 2, (B-base + B-blend) / 2).  
 
-- **SSS Color(2)**: The transition color between the light ramp and the dark ramp, similar to Subsurface Scattering. The default is #E06600 (similar to Orange).  
-- **Rim Color(2)**: The color separating the object from the environment. The default is white.  
+**SSS Color(2)**: The transition color between the light ramp and the dark ramp, similar to Subsurface Scattering. The default is #E06600 (similar to Orange).  
+**Rim Color(2)**: The color separating the object from the environment. The default is white.
+
 ### DOT
 **Back Color(2)**: This section can only be used in combination with the geometry modifier **Core.LSCherryProvider**. It allows controlling Rim Light based on a vector, which can be either the Sun or an Axis object.  
 
+### General
+**Rim Strength**: Controls the intensity of the rim light effect.
+* Range: 0.000 to 1.000
+* Default: 0.100
 
+**Rim Size**: Adjusts the size of the rim light effect on the object.
+* Range: 0.000 to 1.000
+* Default: 0.300
 
-![image](https://github.com/user-attachments/assets/b76d6ebf-1b8a-49a0-92fd-a8f815c51ac8)
+**Roughness**: Sets the roughness value for the rim light, influencing its softness.
+* Range: 0.000 to 1.000
+* Default: 0.000
+
+**Pattern**: Applies patterns to the Diffuse, with the default color set to white. The intensity of the effect depends on the input value; the smaller the value, the stronger the effect. This socket is useful for hand-drawn shading styles such as cross-hatching, hatching, stippling, contour hatching, scribbling, and more.
+* Range: Black to White
+* Default: White
+
+**Emission**:
+Sets the color of the emission effect. If black, the emission is disabled.
+
+**Emission Strength**:
+Determines the brightness of the emission.
+* Range: 0.000 to ∞
+* Default: 1.000
+
+**Alpha**:
+Controls the transparency of the material.
+* Range: 0.000 (fully transparent) to 1.000 (fully opaque)
+* Default: 1.000
+
+**Default Normal**:
+Configures the default normal mapping. Use it for additional normal map blending.
+* Range: 0.000 to 1.000
+* Default: 1.000
+
+**Normal**
+This section allows detailed control of normal mapping. Additional options may appear based on connected nodes.
+* Default: bluey-purple colours or #8080FF
+
+### Styles
+
+### Others
+
+### Config
 
 ## Ray Toon
 ## Other Core
