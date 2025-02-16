@@ -1,4 +1,4 @@
-**OUTDATED**
+**OUTDATED, 1.1.0 WILL REPLACE**
 
 The materials in Honkai Impact 3 consist of corresponding parts for each object:
 - Body
