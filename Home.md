@@ -6,9 +6,9 @@ This wiki page aims to provide guidance on working with nodes in LSCherry and ut
 ## Table of contents
 
 1. [LSCherry Framework document](https://github.com/lvoxx/LSCherry/wiki/LSCherry-Framework)
-2. [Genshin Impact build-in starter](https://github.com/lvoxx/LSCherry/wiki/Genshin-Impact-starter)
-3. [Honkai Impact 3 build-in starter](https://github.com/lvoxx/LSCherry/wiki/Honkai-Impact-3-starter)
-4. [Honkai Star Rail build-in starter](https://github.com/lvoxx/LSCherry/wiki/Honkai-Star-Rail-starter)
+2. [Genshin Impact starter](https://github.com/lvoxx/LSCherry/wiki/Genshin-Impact-starter)
+3. [Honkai Impact 3 starter](https://github.com/lvoxx/LSCherry/wiki/Honkai-Impact-3-starter)
+4. [Honkai Star Rail starter](https://github.com/lvoxx/LSCherry/wiki/Honkai-Star-Rail-starter)
 5. [Migrate Guide](https://github.com/lvoxx/LSCherry/wiki/Migrate-Guide)
 
 ## Disclaimer
