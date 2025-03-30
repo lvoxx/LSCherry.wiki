@@ -189,11 +189,41 @@ Used to adjust the ramp in a custom direction other than Core and Dot. Note: Be 
 This is where global configs are stored and should only be modified when applying them to the main project after setup (useful if already imported into localized all). Avoid using drivers here due to CPU resource consumption issues.
 
 **Blend Base And Custom Ramp**
+
+Used to blend the ramp between the base and custom areas where **Enable Custom Ramp** is activated.
+
+![1](https://github.com/user-attachments/assets/da372311-ccbe-4bd0-a7b9-4dd39a2eb10c)
+
 **Mix Core And Dot**
+
+Used to mix between Core and Dot modes; it's best to apply a value of 0 or 1.
+
+![1](https://github.com/user-attachments/assets/670cb3d7-f062-405f-84de-d295e54dd582)
+
 ** Value Enhance**
-** World Color**
+
+Used to enhance the raw dark shading area before applying Ramp Style.  
+
+___Note:___ Do not set to 1, as white × color = color with value above 1.
+
+![1](https://github.com/user-attachments/assets/79bdcbd9-1903-4b6a-9d49-a8de750dd4f2)
+
+**World Color**
+
+Allows the world's color to affect the entire object, including Base, Shadow, Rim, and Back Color. It is usually used with the **World Color Provider** node to perform color blending, with a default value of 1. If **World Color Enable** = 0, a multiplication effect is applied to the object.  
+
+Currently, Blender does not have a node to retrieve the average world color, but you can check out Goo Engine.
+
+![1](https://github.com/user-attachments/assets/c8d123b1-6565-4bcd-95a9-d14f2f190863)
 
 ## Ray Toon
+
+This is an alternative solution to **Make Toon** that does not use **Dot** and relies on the environment. While it almost resolves the drawbacks of **Make Toon**, it is more limited in terms of easy customization.  
+
+If you don't have a powerful enough GPU, such as a NVIDIA GeForce GTX 1050, AMD Radeon RX 560, or lower, consider avoiding this shading workflow.
+
+![ảnh](https://github.com/user-attachments/assets/d1508d56-affe-449b-8d9a-f2933a19dbca)
+
 ## Other Core
 ## Custom Ramp
 
