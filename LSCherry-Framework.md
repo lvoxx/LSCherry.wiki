@@ -172,11 +172,29 @@ The "Back Style" node controls the ramp on the back of the object, usually the d
 
 ### Others
 
+**Other Layer**
+
+Used to override all layers in "Make Toon," including custom ramps, if you don't want to use Combined afterward.
+
+![ảnh](https://github.com/user-attachments/assets/0fb8385f-96ce-4703-94a7-8d081d9c9a07)
+
+**Custom Ramp**
+
+Used to adjust the ramp in a custom direction other than Core and Dot. Note: Be careful when using this, as it may not produce the desired result when applied to World Color.
+
+![ảnh](https://github.com/user-attachments/assets/c296613f-723c-4b2c-9297-3158159e735e)
+
 ### Config
+
+This is where global configs are stored and should only be modified when applying them to the main project after setup (useful if already imported into localized all). Avoid using drivers here due to CPU resource consumption issues.
+
+**Blend Base And Custom Ramp**
+**Mix Core And Dot**
+** Value Enhance**
+** World Color**
 
 ## Ray Toon
 ## Other Core
-## Ramp Style
 ## Custom Ramp
 
 # Note:
