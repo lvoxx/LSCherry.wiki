@@ -9,10 +9,10 @@ LSCherry is open source. It is a framework used in Lvoxx projects and consistent
 The term "Cherry" has different meanings depending on the context. It can refer to the LSCherry Framework project, which is where it all began. Over time, other Cherry projects have been built on top of the LSCherry Framework. Most often, when people mention "Cherry," they are referring to the entire ecosystem of LSCherry projects. This reference documentation focuses on the foundation: the LSCherry Framework itself.
 
 * > LSCherry
-* > Cherry-BPotato
-* > Cherry-OSL
-* > Cherry-Comic
-* > Cherry- ... and more
+* > BPotato
+* > GI Starter, HI3 Starter, HSR Starter,...
+* > Comic Starter
+* > And more,...
 
 The LSCherry Framework is divided into multiple modules, and projects can select the modules that fit their needs. At the core of the framework are modules within the core container, including the configuration model and the SnapPuzzle mechanism. Additionally, the LSCherry Framework provides foundational support for various types of shading, including pattern, procedural material, composition, environment, and game built-in shading, as well as cel shading. It also includes LSCherry Core (Dot), a shading framework based on Phong (N dot L-vector), and, in parallel, LSCherry Game Built-In and Simple Procedural Material.
 ## History of LSCherry
@@ -57,7 +57,7 @@ In the future, there will be an addon to support global configuration, making it
 ## Make Toon
 This is one of the key cores of LSCherry, equivalent to Blender's Principled BSDF when starting a material. You can adjust the sockets in this node to create basic shading as needed.
 
-> The "Make Toon" node using Core is only for the EEVEE engine. If you want to use it for Cycles, switch to Dot mode or use Make Ray.
+> The "Make Toon" node using Core is only for the ___EEVEE___ engine. If you want to use it for Cycles, switch to Dot mode or use Make Ray.
 
 ![ảnh](https://github.com/user-attachments/assets/ea8a5c16-5a32-44ee-b2de-5c270acb0ea3)
 
@@ -159,9 +159,16 @@ The "Toon Style" node controls the main ramp shaded onto the object by light or 
 
 The "SSS Style" node controls the color transition ramp between dark and light shaded onto the object. **It does not apply to objects without a gradient between dark and light**.
 
+* Smooth: Smoothness of SSS shading. Default is 0.15
+* SSS Intensity: SSS color value, should be control by SSS Color rather than this. Default is 5.0.
 
+![1](https://github.com/user-attachments/assets/76b728e2-6d17-4a5b-a794-3a5763ad5876)
 
 **Back Style**
+
+The "Back Style" node controls the ramp on the back of the object, usually the dark area, to add detail to the object. It only applies to the Dot mechanism and is not used for Core.
+
+![1](https://github.com/user-attachments/assets/56a92501-01a2-42fd-9469-f89e2a9d1212)
 
 ### Others
 
