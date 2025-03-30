@@ -200,7 +200,7 @@ Used to mix between Core and Dot modes; it's best to apply a value of 0 or 1.
 
 ![1](https://github.com/user-attachments/assets/670cb3d7-f062-405f-84de-d295e54dd582)
 
-** Value Enhance**
+**Value Enhance**
 
 Used to enhance the raw dark shading area before applying Ramp Style.  
 
