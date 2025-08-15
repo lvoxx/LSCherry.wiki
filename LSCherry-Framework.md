@@ -78,8 +78,19 @@ There're 2 types of installation.
 
 ## Quick Start
 
-1. Navigate to Shader Editor, search Make Toon for EEVEE or Make Ray for Cycles. It works as Principle BSDF.
-- Make Sure to put LSCherry Provider geometry node for every toon objects
+You can find the Demo project at [Test](https://github.com/lvoxx/LSCherry/tree/main/test)
+
+1. Select Object to setup LSCherry, navigate to Modifier Panel.
+   - Make Sure to put **LSCherry Provider geometry node** for every **toon** objects.
+   - Choose a main Sun to control the shading.
+
+<img width="476" height="auto" alt="Screenshot 2025-08-15 112821" src="https://github.com/user-attachments/assets/12ba7eba-c3ea-4731-a8e4-b1726b9463f7" />
+
+2. Navigate to Shader Editor, search Make Toon for EEVEE or Make Ray for Cycles, it works as Principle BSDF. Then connecting Make Toon/Make Ray to Output Material.
+
+<img width="766" height="887" alt="ảnh" src="https://github.com/user-attachments/assets/47708214-bee2-4cd7-8be0-2f40aa4bfadc" />
+
+3. Yes, Its done basic setup 🎉🎉🎉. For product-ready setup, check for [Advanced LSCherry](https://github.com/lvoxx/LSCherry/wiki/Advanced-LSCherry) or my project at [Smutbase](https://smutba.se/user/202346/) [Aplaybox](https://www.aplaybox.com/u/765904851)
 
 ---
 
@@ -94,14 +105,16 @@ In the future, there will be an addon to support global configuration, making it
 
 # How to use this ?
 
-## Make Toon
+---
+
+# Make Toon
 This is one of the key cores of LSCherry, equivalent to Blender's Principled BSDF when starting a material. You can adjust the sockets in this node to create basic shading as needed.
 
 > The "Make Toon" node using Core is only for the ___EEVEE___ engine. If you want to use it for Cycles, switch to Dot mode or use Make Ray.
 
 ![ảnh](https://github.com/user-attachments/assets/ea8a5c16-5a32-44ee-b2de-5c270acb0ea3)
 
-### Core
+## Core
 
 **Base Color**: The basic color (texture) of the object. The default is red.
 
@@ -121,12 +134,12 @@ This is one of the key cores of LSCherry, equivalent to Blender's Principled BSD
 ![1](https://github.com/user-attachments/assets/dafbe55c-7ec1-45d2-bb4c-9f113f6bb449)
 _Rim Strength has been set to 1 to improve visual, default is 0.1_
 
-### DOT
+## DOT
 **Back Color(2)**: This section can only be used in combination with the geometry modifier **Core.LSCherryProvider**, and set "Mix Core And Dot" to 1.0. It allows controlling Rim Light based on a vector, which can be either the Sun or an Axis object with vector (0, 0, -1).
 
 ![1](https://github.com/user-attachments/assets/34affd58-58be-472c-a450-398620f5b7a7)
 
-### General
+## General
 **Rim Strength**: Controls the intensity of the rim light effect.
 * Range: 0.000 to 1.000
 * Default: 0.100
@@ -179,7 +192,7 @@ Learn more:
 
 > [Introduction to normal maps (bump mapping)](https://docs.unity3d.com/Manual/StandardShaderMaterialParameterNormalMap.html)
 
-### Styles
+## Styles
 Ramp Style allows adjusting the shading of the ramp using three nodes: Toon Style, SSS Style, and Back Style. The inputs of the nodes are marked as normal but are not actually normal because Blender currently does not allow input sockets to be of a [Map](https://www.geeksforgeeks.org/introduction-to-map-data-structure/#what-is-map-data-structure) type. It is recommended to **manually input a value into the socket** instead of dragging and connecting it to avoid rendering errors in Blender.
 
 ![image](https://github.com/user-attachments/assets/f8b210ae-d2f8-4341-992b-4dbec7fad25e)
@@ -210,9 +223,9 @@ The "Back Style" node controls the ramp on the back of the object, usually the d
 
 ![1](https://github.com/user-attachments/assets/56a92501-01a2-42fd-9469-f89e2a9d1212)
 
-### Others
+## Others
 
-**Other Layer**
+**Other Layer** (Removed since v1.1.5)
 
 Used to override all layers in "Make Toon," including custom ramps, if you don't want to use Combined afterward.
 
@@ -224,7 +237,7 @@ Used to adjust the ramp in a custom direction other than Core and Dot. Note: Be 
 
 ![ảnh](https://github.com/user-attachments/assets/c296613f-723c-4b2c-9297-3158159e735e)
 
-### Config
+## Config
 
 This is where global configs are stored and should only be modified when applying them to the main project after setup (useful if already imported into localized all). Avoid using drivers here due to CPU resource consumption issues.
 
@@ -256,7 +269,9 @@ Currently, Blender does not have a node to retrieve the average world color, but
 
 ![1](https://github.com/user-attachments/assets/c8d123b1-6565-4bcd-95a9-d14f2f190863)
 
-## Ray Toon
+---
+
+# Ray Toon
 
 This is an alternative solution to **Make Toon** that does not use **Dot** and relies on the environment. While it almost resolves the drawbacks of **Make Toon**, it is more limited in terms of easy customization.  
 
@@ -264,8 +279,15 @@ If you don't have a powerful enough GPU, such as a NVIDIA GeForce GTX 1050, AMD 
 
 ![ảnh](https://github.com/user-attachments/assets/d1508d56-affe-449b-8d9a-f2933a19dbca)
 
-## Other Core
-## Custom Ramp
+---
+
+# Other Core
+
+---
+
+# Custom Ramp
+
+---
 
 # Note:
 (1). To temporarily disable this socket, set the color to **white**.
