@@ -24,7 +24,7 @@ This section will help you handle specific situations when working with LSCherry
 
 Situations:
 - Your file has been moved to another folder.
-- Relative path from LSCherry, this is only raised if you use manually linking LSCherry.
+- Relative path from LSCherry, this is only raised if you manually link LSCherry by dragging from Asset library or Link Object.
 - The file isn't correctlly local.
 - Source libraries has removed from computer / moved to another location.
 
