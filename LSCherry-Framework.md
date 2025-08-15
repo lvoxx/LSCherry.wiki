@@ -50,7 +50,7 @@ There're 2 types of installation.
 
 ### Using Addon (Recommended)
 
-1. Download from LSPotato repository [Download addon](https://github.com/lvoxx/Potato-LSCherry/releases). I consider you to download latest version to avoid unexpected issue or bugs.
+1. Download from LSPotato repository [Download addon](https://github.com/lvoxx/LSPotato/releases). I consider you to download latest version to avoid unexpected issue or bugs.
 
 <img width="307" height="144" alt="ảnh" src="https://github.com/user-attachments/assets/cc958dd8-3bf5-4b2a-8ac2-32fbe37ad569" />
 
