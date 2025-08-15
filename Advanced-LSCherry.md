@@ -20,7 +20,7 @@
 
 This section will help you handle specific situations when working with LSCherry. Since each project may have its own style and rules, we’ll need to include a few parameter descriptions and scenarios for each guide.
 
-### Fix my linked Cherry? / Broken linked libs?
+## Fix my linked Cherry? / Broken linked libs?
 
 Situations:
 - Your file has been moved to another folder.
@@ -42,9 +42,9 @@ It looks like this:
 
 (╯°□°)╯︵ ┻━┻  Manually relink LSCherry libraries one by one or just start a new project.
 
-### Share my project to other computer?
+## Share my project to other computer?
 
-2 Solutions:
+There're 2 solutions:
 
 1. Use [LSPotato](https://github.com/lvoxx/LSPotato) to Local all linked libraries. Click on **Make Local** in "Save to Local file" panel.
 
