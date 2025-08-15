@@ -37,10 +37,51 @@ For usage guidance or troubleshooting and debugging questions, we recommend usin
 
 If you already have a solution or a suggested fix, you can submit a pull request on GitHub. However, please note that for all but the simplest issues, we expect a ticket to be created in the issue tracker, where discussions can take place and leave a record for future reference.
 
-## Getting Started
-If you are new to LSCherry, you might want to start using the LSCherry Framework by creating a shader based on LSCherry. LSCherry provides a quick (and guided) way to create a render-ready application based on LSCherry. It is built on the LSCherry Framework, prioritizing configuration-based workflows and designed to help you get started as quickly as possible.
+---
 
-You can use **Make Toon** to create a basic project or follow one of the "How to use this ?" guides, such as **Getting Started Genshin Shading**. These guides are easier to grasp, task-focused, and most of them are based on LSCherry. They also include other projects from the LSCherry ecosystem that you might consider when addressing a specific problem.
+# Getting Started
+
+If you’re just getting started with LSCherry, prioritize using the pre-set default configurations to achieve the fastest results. The framework favors parameter configuration over setting everything up from scratch — unless that specific toon type hasn’t been standardized for LSCherry’s socket inputs.
+If you’re aiming for the best and most stable results, visit [Advanced LSCherry](https://github.com/lvoxx/LSCherry/wiki/Advanced-LSCherry) for configuration guidance. I’ll reserve that page for industry-grade standards and in-depth knowledge.
+
+## Installation
+
+There're 2 types of installation.
+
+### Using Addon (Recommended)
+
+1. Download from LSPotato repository [Download addon](https://github.com/lvoxx/Potato-LSCherry/releases). I consider you to download latest version to avoid unexpected issue or bugs.
+
+<img width="307" height="144" alt="ảnh" src="https://github.com/user-attachments/assets/cc958dd8-3bf5-4b2a-8ac2-32fbe37ad569" />
+
+2. Install LSPotato to your Blender, recommend to use Blender 4.0 or above.
+
+<img width="485" height="167" alt="ảnh" src="https://github.com/user-attachments/assets/5125b854-bc3a-4e96-9533-0e15b6f009dd" />
+
+3. Choose LSCherry version you want, default is latest. And click on Get button, LSCherry is automatically put on Scene Collection.
+
+<img width="603" height="386" alt="Screenshot 2025-08-15 093543" src="https://github.com/user-attachments/assets/606fb268-434e-4ae3-bddd-0245c68b6951" />
+
+### Manually drag Cherry object (For developers)
+
+1. Download a LSCherry release [Here](https://github.com/lvoxx/LSCherry/releases)
+
+<img width="308" height="146" alt="ảnh" src="https://github.com/user-attachments/assets/67031e55-36e4-4880-b4a6-f1fa293eb6a5" />
+
+2. Add LSCherry as a linked Asset Library to your Blender.
+
+<img width="600" height="auto" alt="Screenshot 2025-08-15 095718" src="https://github.com/user-attachments/assets/fad5cba9-3bc3-4843-9950-1a7ef1b6d211" />
+
+3. Drag Cherry object to any collection, recommend to put it in Red Collection named LSCherry-<version> on Scene Collection. And set the collection as Exclude From View Layer.
+
+<img width="1000" height="auto" alt="Screenshot 2025-08-15 100653" src="https://github.com/user-attachments/assets/efc58c03-5117-484d-a0c6-2171958ccc57" />
+
+## Quick Start
+
+1. Navigate to Shader Editor, search Make Toon for EEVEE or Make Ray for Cycles. It works as Principle BSDF.
+- Make Sure to put LSCherry Provider geometry node for every toon objects
+
+---
 
 # Core Structure
 The core of LSCherry lies in Make Toon (Eevee) and Ray Toon (Cycles). All its main operations revolve around one of these nodes, except for nodes specifically designated for transparency, emission, or special cores. The main processing flow of LSCherry is single-threaded, accompanied by its associated configurations.
