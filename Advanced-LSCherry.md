@@ -1,9 +1,32 @@
+# 
 
 ---
 
 # How to...
 
 This section will help you handle specific situations when working with LSCherry. Since each project may have its own style and rules, we’ll need to include a few parameter descriptions and scenarios for each guide.
+
+### Fix my linked Cherry? / Broken linked libs?
+
+Situations:
+- Your file has been moved to another folder.
+- Relative path from LSCherry, this is only raised if you use manually linking LSCherry.
+- The file isn't correctlly local.
+- Source libraries has removed from computer / moved to another location.
+
+It looks like this:
+
+<img width="500" height="auto" alt="ảnh" src="https://github.com/user-attachments/assets/e355711a-07f7-4ca5-9183-6f3548cc4571" />
+
+1. If the Cherry object still looks like this, just reverse your file moves. **REMEMBER: DO NOT SAVE THE FILE BEFORE FIX IT**
+
+<img width="117" height="33" alt="ảnh" src="https://github.com/user-attachments/assets/a61103ae-8c48-4cf3-afcf-b08bbbf348b0" />
+
+2. Else it looks like this
+
+<img width="129" height="25" alt="ảnh" src="https://github.com/user-attachments/assets/7fe68c0c-41d8-4f3e-bdc1-3a736e437f56" />
+
+(╯°□°)╯︵ ┻━┻  Manually relink LSCherry libraries one by one or just start a new project.
 
 ### Share my project to other computer?
 
