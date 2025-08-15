@@ -33,9 +33,9 @@ When exploring a framework, it is essential not only to know what it does but al
 - **Set high standards for node quality.** The LSCherry Framework places a strong emphasis on providing meaningful, comprehensive, and accurate documentation. It is one of the few projects with a clean code structure, free from circular dependencies between packages.
 
 ## Feedback and Contributions
-For usage guidance or troubleshooting and debugging questions, we recommend using [Blender StackExchange](https://blender.stackexchange.com/). Using LSCherry tag. If you are certain there is an issue in the LSCherry Framework or wish to propose a new feature, please use [Github Issues](https://github.com/lvoxx/LSCherry/issues).
+For usage guidance or troubleshooting and debugging questions, i recommend using [Blender StackExchange](https://blender.stackexchange.com/). Using LSCherry tag. If you are certain there is an issue in the LSCherry Framework or wish to propose a new feature, please use [Github Issues](https://github.com/lvoxx/LSCherry/issues).
 
-If you already have a solution or a suggested fix, you can submit a pull request on GitHub. However, please note that for all but the simplest issues, we expect a ticket to be created in the issue tracker, where discussions can take place and leave a record for future reference.
+If you already have a solution or a suggested fix, you can submit a pull request on GitHub. However, please note that for all but the simplest issues, i expect a ticket to be created in the issue tracker, where discussions can take place and leave a record for future reference.
 
 ---
 
@@ -46,7 +46,7 @@ If you’re aiming for the best and most stable results, visit [Advanced LSCherr
 
 ## Installation
 
-There're 2 types of installation.
+There're 2 types of installations.
 
 ### Using Addon (Recommended)
 
@@ -72,7 +72,8 @@ There're 2 types of installation.
 
 <img width="600" height="auto" alt="Screenshot 2025-08-15 095718" src="https://github.com/user-attachments/assets/fad5cba9-3bc3-4843-9950-1a7ef1b6d211" />
 
-3. Drag Cherry object to any collection, recommend to put it in Red Collection named LSCherry-<version> on Scene Collection. And set the collection as Exclude From View Layer.
+3. Drag Cherry object to any collection, recommend to put it in Red Collection under Scene Collection. And set the collection as Exclude From View Layer.
+**Best Practice**: Name the collection as LSCherry-(version). Ex: LSChery-1.0.0. Make everyone knows which LSCherry's version is.
 
 <img width="1000" height="auto" alt="Screenshot 2025-08-15 100653" src="https://github.com/user-attachments/assets/efc58c03-5117-484d-a0c6-2171958ccc57" />
 
