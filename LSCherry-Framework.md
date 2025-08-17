@@ -104,9 +104,9 @@ It starts with textures (either RGB or procedural). For special game shading, bu
 
 In the future, there will be an addon to support global configuration, making it easier to synchronize shading.
 
-# How to use this ?
-
 ---
+
+# How to use this ?
 
 ## Make Toon
 This is one of the key cores of LSCherry, equivalent to Blender's Principled BSDF when starting a material. You can adjust the sockets in this node to create basic shading as needed.
