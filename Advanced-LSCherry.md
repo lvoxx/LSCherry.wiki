@@ -32,7 +32,7 @@ It looks like this:
 
 <img width="500" height="auto" alt="ảnh" src="https://github.com/user-attachments/assets/e355711a-07f7-4ca5-9183-6f3548cc4571" />
 
-1. If the Cherry object still looks like this, just reverse your file moves. **REMEMBER: DO NOT SAVE THE FILE BEFORE FIX IT**
+1. If the Cherry object still looks like this, just reverse your file moves. **REMEMBER: DO NOT SAVE THE FILE BEFORE FIXING IT**
 
 <img width="117" height="33" alt="ảnh" src="https://github.com/user-attachments/assets/a61103ae-8c48-4cf3-afcf-b08bbbf348b0" />
 
