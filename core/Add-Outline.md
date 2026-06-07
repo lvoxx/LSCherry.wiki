@@ -12,7 +12,6 @@
   <div style="flex: 3;">
     <img src="assets\core\Add_Outline.png" style="width:100%; border-radius:8px;">
   </div>
-
 </div>
 
 > [!TIP]
@@ -31,6 +30,7 @@ Controls the transparency of the surface, where 1.0 is fully opaque.
 ## Output
 
 ### Shader
+
 Standard shader output.
 
 ## Example

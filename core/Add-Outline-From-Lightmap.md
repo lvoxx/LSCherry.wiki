@@ -9,7 +9,6 @@
   <div style="flex: 3;">
     <img src="assets\core\Add_Outline_From_Lightmap.png" style="width:100%; border-radius:8px;">
   </div>
-
 </div>
 
 ## Inputs:
