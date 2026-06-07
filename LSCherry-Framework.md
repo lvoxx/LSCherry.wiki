@@ -46,9 +46,7 @@ If you’re aiming for the best and most stable results, visit [Advanced LSCherr
 
 ## Installation
 
-There're 2 types of installations.
-
-### Using Addon (Recommended)
+There're 2 types of installations and 2 differences main version.
 
 1. Download from LSPotato repository [Download addon](https://github.com/lvoxx/LSPotato/releases). I consider you to download latest version to avoid unexpected issue or bugs.
 
@@ -57,6 +55,22 @@ There're 2 types of installations.
 2. Install LSPotato to your Blender, recommend to use Blender 4.0 or above.
 
 <img width="485" height="167" alt="ảnh" src="https://github.com/user-attachments/assets/5125b854-bc3a-4e96-9533-0e15b6f009dd" />
+
+### Using Addon main feature 2.x.x (Recommended)
+
+> [!NOTE]
+> Version **2.x.x** only for **Blender 5**.
+
+3. It’s done. LSPotato 2.x.x uses automatic node generation and a geometry node hash check mechanism, so you don’t need to do anything extra.
+
+> [!IMPORTANT] 
+> LSCherry and LSPotato on the 2.x branch share the same version, so you don’t need to choose a specific LSCherry version.
+
+
+### Using Addon main feature 1.x.x
+
+> [!NOTE]
+> Version **1.x.x** only for **Blender 4**.
 
 3. Choose LSCherry version you want, default is latest. And click on Get button, LSCherry is automatically put on Scene Collection.
 
