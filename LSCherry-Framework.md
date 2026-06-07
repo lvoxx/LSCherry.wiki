@@ -24,10 +24,10 @@
 
 ## Combiner
 
-* [Add Fake Shadow Color](https://github.com/lvoxx/LSCherry/wiki/Add-Fake-Shadow-Color)
 * [Add Fake Bright Color](https://github.com/lvoxx/LSCherry/wiki/Add-Fake-Bright-Color)
-* [Blend Color](https://github.com/lvoxx/LSCherry/wiki/Blend-Color)
+* [Add Fake Shadow Color](https://github.com/lvoxx/LSCherry/wiki/Add-Fake-Shadow-Color)
 * [Add Transparent](https://github.com/lvoxx/LSCherry/wiki/Add-Transparent)
+* [Blend Color](https://github.com/lvoxx/LSCherry/wiki/Blend-Color)
 * [Get Light Area](https://github.com/lvoxx/LSCherry/wiki/Get-Light-Area)
 
 ---
@@ -41,6 +41,7 @@
 * [Diagonal Stripe Pattern](https://github.com/lvoxx/LSCherry/wiki/Diagonal-Stripe-Pattern)
 * [Dot Hatching Pattern](https://github.com/lvoxx/LSCherry/wiki/Dot-Hatching-Pattern)
 * [Half Checker Hatching Pattern](https://github.com/lvoxx/LSCherry/wiki/Half-Checker-Hatching-Pattern)
+* [Kristof Dedene Painted Pattern](https://github.com/lvoxx/LSCherry/wiki/Kristof-Dedene-Painted-Pattern)
 * [Line Hatching Pattern](https://github.com/lvoxx/LSCherry/wiki/Line-Hatching-Pattern)
 * [Painted Pattern 001](https://github.com/lvoxx/LSCherry/wiki/Painted-Pattern-001)
 * [Painted Pattern 002](https://github.com/lvoxx/LSCherry/wiki/Painted-Pattern-002)
@@ -53,27 +54,26 @@
 * [Watercolor Pattern 001](https://github.com/lvoxx/LSCherry/wiki/Watercolor-Pattern-001)
 * [Watercolor Pattern 002](https://github.com/lvoxx/LSCherry/wiki/Watercolor-Pattern-002)
 * [Watercolor Pattern 003](https://github.com/lvoxx/LSCherry/wiki/Watercolor-Pattern-003)
-* [Kristof Dedene Painted Pattern](https://github.com/lvoxx/LSCherry/wiki/Kristof-Dedene-Painted-Pattern)
 
 ---
 
 ### Post Production
 
 * [Add Core Specular](https://github.com/lvoxx/LSCherry/wiki/Add-Core-Specular)
-* [Add Specular](https://github.com/lvoxx/LSCherry/wiki/Add-Specular)
 * [Add Dot Specular](https://github.com/lvoxx/LSCherry/wiki/Add-Dot-Specular)
-* [Add Toon Highlight](https://github.com/lvoxx/LSCherry/wiki/Add-Toon-Highlight)
-* [Add Random Toon Highlight](https://github.com/lvoxx/LSCherry/wiki/Add-Random-Toon-Highlight)
-* [Add Highlight](https://github.com/lvoxx/LSCherry/wiki/Add-Highlight)
+* [Add Frequent Hair Highlight](https://github.com/lvoxx/LSCherry/wiki/Add-Frequent-Hair-Highlight)
 * [Add Highlight From Lightmap](https://github.com/lvoxx/LSCherry/wiki/Add-Highlight-From-Lightmap)
 * [Add Highlight From Spheremap](https://github.com/lvoxx/LSCherry/wiki/Add-Highlight-From-Spheremap)
-* [Add Frequent Hair Highlight](https://github.com/lvoxx/LSCherry/wiki/Add-Frequent-Hair-Highlight)
-* [Add Tint V Body](https://github.com/lvoxx/LSCherry/wiki/Add-Tint-V-Body)
+* [Add Highlight](https://github.com/lvoxx/LSCherry/wiki/Add-Highlight)
 * [Add Invert Tint V Body](https://github.com/lvoxx/LSCherry/wiki/Add-Invert-Tint-V-Body)
-* [Random Color](https://github.com/lvoxx/LSCherry/wiki/Random-Color)
-* [Quick To Filmic](https://github.com/lvoxx/LSCherry/wiki/Quick-To-Filmic)
-* [Standard To Filmic](https://github.com/lvoxx/LSCherry/wiki/Standard-To-Filmic)
+* [Add Random Toon Highlight](https://github.com/lvoxx/LSCherry/wiki/Add-Random-Toon-Highlight)
+* [Add Specular](https://github.com/lvoxx/LSCherry/wiki/Add-Specular)
+* [Add Tint V Body](https://github.com/lvoxx/LSCherry/wiki/Add-Tint-V-Body)
+* [Add Toon Highlight](https://github.com/lvoxx/LSCherry/wiki/Add-Toon-Highlight)
 * [Disable All Shader](https://github.com/lvoxx/LSCherry/wiki/Disable-All-Shader)
+* [Quick To Filmic](https://github.com/lvoxx/LSCherry/wiki/Quick-To-Filmic)
+* [Random Color](https://github.com/lvoxx/LSCherry/wiki/Random-Color)
+* [Standard To Filmic](https://github.com/lvoxx/LSCherry/wiki/Standard-To-Filmic)
 
 ---
 
@@ -86,47 +86,47 @@
 ### Starters → Strinova
 
 * [Body Starter](https://github.com/lvoxx/LSCherry/wiki/Body-Starter)
-* [Face Starter](https://github.com/lvoxx/LSCherry/wiki/Face-Starter)
-* [Hair Starter](https://github.com/lvoxx/LSCherry/wiki/Hair-Starter)
-* [Skin Starter](https://github.com/lvoxx/LSCherry/wiki/Skin-Starter)
 * [Body Textures Resolver](https://github.com/lvoxx/LSCherry/wiki/Body-Textures-Resolver)
+* [Face Starter](https://github.com/lvoxx/LSCherry/wiki/Face-Starter)
 * [Face Textures Resolver](https://github.com/lvoxx/LSCherry/wiki/Face-Textures-Resolver)
+* [Hair Starter](https://github.com/lvoxx/LSCherry/wiki/Hair-Starter)
 * [Hair Textures Resolver](https://github.com/lvoxx/LSCherry/wiki/Hair-Textures-Resolver)
-* [Matcap Resolver](https://github.com/lvoxx/LSCherry/wiki/Matcap-Resolver)
-* [Shadow Body Bundle](https://github.com/lvoxx/LSCherry/wiki/Shadow-Body-Bundle)
-* [Shadow Hair Bundle](https://github.com/lvoxx/LSCherry/wiki/Shadow-Hair-Bundle)
-* [SSS Body Bundle](https://github.com/lvoxx/LSCherry/wiki/SSS-Body-Bundle)
-* [SSS Hair Bundle](https://github.com/lvoxx/LSCherry/wiki/SSS-Hair-Bundle)
 * [Mask 1 Range Body Bundle](https://github.com/lvoxx/LSCherry/wiki/Mask-1-Range-Body-Bundle)
 * [Mask 1 Range Hair Bundle](https://github.com/lvoxx/LSCherry/wiki/Mask-1-Range-Hair-Bundle)
 * [Mask 2 Range Body Bundle](https://github.com/lvoxx/LSCherry/wiki/Mask-2-Range-Body-Bundle)
 * [Mask 2 Range Hair Bundle](https://github.com/lvoxx/LSCherry/wiki/Mask-2-Range-Hair-Bundle)
+* [Matcap Resolver](https://github.com/lvoxx/LSCherry/wiki/Matcap-Resolver)
+* [Shadow Body Bundle](https://github.com/lvoxx/LSCherry/wiki/Shadow-Body-Bundle)
+* [Shadow Hair Bundle](https://github.com/lvoxx/LSCherry/wiki/Shadow-Hair-Bundle)
+* [Skin Starter](https://github.com/lvoxx/LSCherry/wiki/Skin-Starter)
+* [SSS Body Bundle](https://github.com/lvoxx/LSCherry/wiki/SSS-Body-Bundle)
+* [SSS Hair Bundle](https://github.com/lvoxx/LSCherry/wiki/SSS-Hair-Bundle)
 
 ---
 
 ### Utils → BNodes
 
-* [And](https://github.com/lvoxx/LSCherry/wiki/And)
-* [Or](https://github.com/lvoxx/LSCherry/wiki/Or)
-* [Not](https://github.com/lvoxx/LSCherry/wiki/Not)
-* [Xor](https://github.com/lvoxx/LSCherry/wiki/Xor)
-* [Xnor](https://github.com/lvoxx/LSCherry/wiki/Xnor)
-* [Nand](https://github.com/lvoxx/LSCherry/wiki/Nand)
-* [Nor](https://github.com/lvoxx/LSCherry/wiki/Nor)
 * [A To B](https://github.com/lvoxx/LSCherry/wiki/A-To-B)
+* [And](https://github.com/lvoxx/LSCherry/wiki/And)
 * [Background Color](https://github.com/lvoxx/LSCherry/wiki/Background-Color)
 * [Blend Dark](https://github.com/lvoxx/LSCherry/wiki/Blend-Dark)
-* [Blend Light](https://github.com/lvoxx/LSCherry/wiki/Blend-Light)
 * [Blend It](https://github.com/lvoxx/LSCherry/wiki/Blend-It)
+* [Blend Light](https://github.com/lvoxx/LSCherry/wiki/Blend-Light)
 * [Default Attribute Alpha](https://github.com/lvoxx/LSCherry/wiki/Default-Attribute-Alpha)
 * [Default Attribute Color](https://github.com/lvoxx/LSCherry/wiki/Default-Attribute-Color)
 * [Default Attribute Fac](https://github.com/lvoxx/LSCherry/wiki/Default-Attribute-Fac)
 * [Default Attribute Vector](https://github.com/lvoxx/LSCherry/wiki/Default-Attribute-Vector)
 * [From A To B](https://github.com/lvoxx/LSCherry/wiki/From-A-To-B)
 * [Limit Color Value](https://github.com/lvoxx/LSCherry/wiki/Limit-Color-Value)
+* [Nand](https://github.com/lvoxx/LSCherry/wiki/Nand)
+* [Nor](https://github.com/lvoxx/LSCherry/wiki/Nor)
+* [Not](https://github.com/lvoxx/LSCherry/wiki/Not)
+* [Or](https://github.com/lvoxx/LSCherry/wiki/Or)
 * [Use Override](https://github.com/lvoxx/LSCherry/wiki/Use-Override)
 * [Value Enhance](https://github.com/lvoxx/LSCherry/wiki/Value-Enhance)
 * [World Color](https://github.com/lvoxx/LSCherry/wiki/World-Color)
+* [Xnor](https://github.com/lvoxx/LSCherry/wiki/Xnor)
+* [Xor](https://github.com/lvoxx/LSCherry/wiki/Xor)
 
 ---
 
@@ -139,40 +139,40 @@
 * [Face Normal Builder](https://github.com/lvoxx/LSCherry/wiki/Face-Normal-Builder)
 * [Face Ramp Builder](https://github.com/lvoxx/LSCherry/wiki/Face-Ramp-Builder)
 * [Face Ramp Vector Provider](https://github.com/lvoxx/LSCherry/wiki/Face-Ramp-Vector-Provider)
-* [Nose Ramp Builder](https://github.com/lvoxx/LSCherry/wiki/Nose-Ramp-Builder)
 * [Metal Ramp](https://github.com/lvoxx/LSCherry/wiki/Metal-Ramp)
+* [Mix Transparent VFX](https://github.com/lvoxx/LSCherry/wiki/Mix-Transparent-VFX)
+* [Nose Ramp Builder](https://github.com/lvoxx/LSCherry/wiki/Nose-Ramp-Builder)
 * [Rim Metal Ramp](https://github.com/lvoxx/LSCherry/wiki/Rim-Metal-Ramp)
-* [Stylized Fresnel](https://github.com/lvoxx/LSCherry/wiki/Stylized-Fresnel)
-* [XY Wave Texture](https://github.com/lvoxx/LSCherry/wiki/XY-Wave-Texture)
-* [Simple Skin Type 1](https://github.com/lvoxx/LSCherry/wiki/Simple-Skin-Type-1)
 * [Simple Pantyhose Type 1](https://github.com/lvoxx/LSCherry/wiki/Simple-Pantyhose-Type-1)
 * [Simple Pantyhose Type 2](https://github.com/lvoxx/LSCherry/wiki/Simple-Pantyhose-Type-2)
-* [Mix Transparent VFX](https://github.com/lvoxx/LSCherry/wiki/Mix-Transparent-VFX)
+* [Simple Skin Type 1](https://github.com/lvoxx/LSCherry/wiki/Simple-Skin-Type-1)
 * [SST1](https://github.com/lvoxx/LSCherry/wiki/SST1)
+* [Stylized Fresnel](https://github.com/lvoxx/LSCherry/wiki/Stylized-Fresnel)
+* [XY Wave Texture](https://github.com/lvoxx/LSCherry/wiki/XY-Wave-Texture)
 
 ---
 
 ### Utils → Ramp Style
 
-* [Toon Style](https://github.com/lvoxx/LSCherry/wiki/Toon-Style)
-* [SSS Style](https://github.com/lvoxx/LSCherry/wiki/SSS-Style)
 * [Back Style](https://github.com/lvoxx/LSCherry/wiki/Back-Style)
-* [Toon Harden](https://github.com/lvoxx/LSCherry/wiki/Toon-Harden)
 * [SSS Harden](https://github.com/lvoxx/LSCherry/wiki/SSS-Harden)
+* [SSS Style](https://github.com/lvoxx/LSCherry/wiki/SSS-Style)
+* [Toon Harden](https://github.com/lvoxx/LSCherry/wiki/Toon-Harden)
+* [Toon Style](https://github.com/lvoxx/LSCherry/wiki/Toon-Style)
 
 ---
 
 ### Utils → Separator
 
 * [Color Selector](https://github.com/lvoxx/LSCherry/wiki/Color-Selector)
-* [Number Extract](https://github.com/lvoxx/LSCherry/wiki/Number-Extract)
-* [Number Compress](https://github.com/lvoxx/LSCherry/wiki/Number-Compress)
-* [Number Sequence](https://github.com/lvoxx/LSCherry/wiki/Number-Sequence)
 * [Combined To Shader](https://github.com/lvoxx/LSCherry/wiki/Combined-To-Shader)
-* [Toonify PBR Colors](https://github.com/lvoxx/LSCherry/wiki/Toonify-PBR-Colors)
 * [Convert 0–255 To 0–1](https://github.com/lvoxx/LSCherry/wiki/Convert-0-255-To-0-1)
+* [Number Compress](https://github.com/lvoxx/LSCherry/wiki/Number-Compress)
+* [Number Extract](https://github.com/lvoxx/LSCherry/wiki/Number-Extract)
+* [Number Sequence](https://github.com/lvoxx/LSCherry/wiki/Number-Sequence)
 * [Set Color From Lightmap](https://github.com/lvoxx/LSCherry/wiki/Set-Color-From-Lightmap)
 * [To Oxy](https://github.com/lvoxx/LSCherry/wiki/To-Oxy)
+* [Toonify PBR Colors](https://github.com/lvoxx/LSCherry/wiki/Toonify-PBR-Colors)
 
 ---
 
@@ -185,15 +185,15 @@
 
 ### Main Tools
 
-* [Make Toon](https://github.com/lvoxx/LSCherry/wiki/Make-Toon)
 * [Make Ray](https://github.com/lvoxx/LSCherry/wiki/Make-Ray)
-* [Simple Toon](https://github.com/lvoxx/LSCherry/wiki/Simple-Toon)
+* [Make Toon](https://github.com/lvoxx/LSCherry/wiki/Make-Toon)
+* [Separate Lightmap](https://github.com/lvoxx/LSCherry/wiki/Separate-Lightmap)
 * [Simple Make Toon](https://github.com/lvoxx/LSCherry/wiki/Simple-Make-Toon)
 * [Simple Pantyhose](https://github.com/lvoxx/LSCherry/wiki/Simple-Pantyhose)
 * [Simple Randomize](https://github.com/lvoxx/LSCherry/wiki/Simple-Randomize)
+* [Simple Toon](https://github.com/lvoxx/LSCherry/wiki/Simple-Toon)
 * [Stack Next Toon](https://github.com/lvoxx/LSCherry/wiki/Stack-Next-Toon)
 * [Stacked Toon Builder](https://github.com/lvoxx/LSCherry/wiki/Stacked-Toon-Builder)
-* [Separate Lightmap](https://github.com/lvoxx/LSCherry/wiki/Separate-Lightmap)
 
 ---
 
