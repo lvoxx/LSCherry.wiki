@@ -3,7 +3,6 @@
 * [Home](./Home)
 * [LSCherry Framework](./LSCherry-Framework)
 * [Migrate Guide](./Migrate-Guide)
-* [Strinova Starter](./Strinova-starter)
 
 ---
 
@@ -50,6 +49,23 @@
 ---
 
 ## [Starters](./Starters)
+
+
+### [Strinova](./Starters-Honkai-Impact-3)
+
+### [Strinova](./Starters-Genshin-Impact)
+
+### [Strinova](./Starters-Honkai-StarRail)
+
+### [Strinova](./Starters-Zenless-Zone-Zero)
+
+### [Strinova](./Starters-Aether-Gazor)
+
+### [Strinova](./Starters-Wuthering-Waves)
+
+### [Strinova](./Starters-Punishing-Gray-Raven)
+
+### [Strinova](./Starters-Project-Snow)
 
 ### [Strinova](./Starters-Strinova)
 * [Body Starter](./Body-Starter)
