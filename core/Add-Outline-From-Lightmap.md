@@ -38,13 +38,13 @@ Standard shader output.
 
 ## Render Example
 
-<div style="display:flex; gap:10px;">
-  <div style="flex:1;">
+<div style="display:flex; gap:12px;">
+  <div style="flex:1; text-align:center;">
     <p><b>Outline Off</b></p>
     <img src="assets\Add_Outline_From_Lightmap_Off.png" style="width:100%; border-radius:8px;">
   </div>
 
-  <div style="flex:1;">
+  <div style="flex:1; text-align:center;">
     <p><b>Outline On</b></p>
     <img src="assets\Add_Outline_From_Lightmap_On.png" style="width:100%; border-radius:8px;">
   </div>
