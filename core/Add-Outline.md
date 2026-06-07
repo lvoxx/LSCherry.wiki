@@ -13,19 +13,16 @@ It is commonly used together with LS Outline, LS Outline And Rim, LS Outline And
 
 ## Inputs:
 
-### Outline Color
-
-A standard color input or a texture.
-
-### Alpha
-
-Opacity (0 = fully transparent, 1 = fully opaque).
+| Input           | Type         | Default                        | Range        | Description                                        |
+| --------------- | ------------ | ------------------------------ | ------------ | -------------------------------------------------- |
+| `Outline Color` | Color (RGBA) | (0.01277, 0.01277, 0.01277, 1) | —            | Color value for this slot.                         |
+| `Alpha`         | Float        | 1                              | 0–1 (factor) | Opacity (0 = fully transparent, 1 = fully opaque). |
 
 ## Output
 
-### Shader
-
-Standard shader output.
+| Output    | Type   | Description    |
+| --------- | ------ | -------------- |
+| `Outline` | Shader | Shader stream. |
 
 ## Example
 

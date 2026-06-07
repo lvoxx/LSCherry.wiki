@@ -1,49 +1,42 @@
 # Add-Outline-From-Lightmap
 
-<div style="display: flex; gap: 20px; align-items: flex-start;">
-  <div style="flex: 7;">
-    <p>
-      Node Add Outline From Lightmap is used to quickly create an outline material similar to Add Outline, but it is designed to work in combination with Set Color From Lightmap for faster workflow and setup.
-    </p>
-  </div>
-  <div style="flex: 3;">
-    <img src="assets\core\Add_Outline_From_Lightmap.png" style="width:100%; border-radius:8px;">
-  </div>
-</div>
+**Menu:** `Add Shader > LSCherry > Core > Add Outline From Lightmap`
+
+Outline whose color is driven per-region by a lightmap + a 5-stop ramp, so different parts get different outline tints.
+
+<img src="assets\core\Add_Outline_From_Lightmap.png" style="width:100%; border-radius:8px;">
 
 ## Inputs:
 
-### Outline Color
-
-A standard color input or a texture.
-
-### Alpha
-
-Controls the transparency of the surface, where 1.0 is fully opaque.
-
-### Map 1 – Map 5
-Define up to five color slots (or textures) used for different lightmap intensity regions. Each map corresponds to a specific value range.
-
-### Range 1 – Range 5
-These values split the lightmap intensity into segments from 0.0 → Range 1 → Range 2 → Range 3 → Range 4 → Range 5 → 1.0. Each segment determines which corresponding Map is applied. Lower ranges affect darker areas, while higher ranges affect brighter areas.
+| Input           | Type         | Default            | Range        | Description                                                            |
+| --------------- | ------------ | ------------------ | ------------ | ---------------------------------------------------------------------- |
+| `Lighmap Alpha` | Float        | 0                  | 0 – 1        | Alpha channel of the lightmap, commonly used as a shadow/AO factor.    |
+| `Alpha`         | Float        | 1                  | 0–1 (factor) | Opacity (0 = fully transparent, 1 = fully opaque).                     |
+| `Map 1`         | Color (RGBA) | (0.5, 0.5, 0.5, 1) | —            | Ramp color stop — one color of the generated toon ramp.                |
+| `Map 2`         | Color (RGBA) | (0.5, 0.5, 0.5, 1) | —            | Ramp color stop — one color of the generated toon ramp.                |
+| `Map 3`         | Color (RGBA) | (0, 0, 0, 1)       | —            | Ramp color stop — one color of the generated toon ramp.                |
+| `Map 4`         | Color (RGBA) | (0, 0, 0, 1)       | —            | Ramp color stop — one color of the generated toon ramp.                |
+| `Map 5`         | Color (RGBA) | (0, 0, 0, 1)       | —            | Ramp color stop — one color of the generated toon ramp.                |
+| `Range 1`       | Float        | 0.125              | 0–1 (factor) | Ramp range stop — position of a band edge in the generated color ramp. |
+| `Range 2`       | Float        | 0.25               | 0–1 (factor) | Ramp range stop — position of a band edge in the generated color ramp. |
+| `Range 3`       | Float        | 0.375              | 0–1 (factor) | Ramp range stop — position of a band edge in the generated color ramp. |
+| `Range 4`       | Float        | 0.62               | 0–1 (factor) | Ramp range stop — position of a band edge in the generated color ramp. |
 
 ## Output
 
-### Shader
-Standard shader output.
+| Output    | Type   | Description    |
+| --------- | ------ | -------------- |
+| `Outline` | Shader | Shader stream. |
 
 ## Render Example
 
-<div style="display:flex; gap:12px;">
-  <div style="flex:1; text-align:center;">
-    <p><b>Outline Off</b></p>
-    <img src="assets\core\Add_Outline_From_Lightmap_Off.png" style="width:100%; border-radius:8px;">
-  </div>
-  <div style="flex:1; text-align:center;">
-    <p><b>Outline On</b></p>
-    <img src="assets\core\Add_Outline_From_Lightmap_On.png" style="width:100%; border-radius:8px;">
-  </div>
-</div>
+#### Outline Off
+
+<img src="assets\core\Add_Outline_From_Lightmap_Off.png" style="width:100%; border-radius:8px;">
+
+#### Outline On
+
+<img src="assets\core\Add_Outline_From_Lightmap_On.png" style="width:100%; border-radius:8px;">
 
 ## Nodes Example
 
