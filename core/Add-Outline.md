@@ -11,7 +11,7 @@ It is commonly used together with LS Outline, LS Outline And Rim, LS Outline And
 > [!TIP]
 > You can combine it with Set Color From Lightmap to generate different colors across multiple surfaces.
 
-## Inputs:
+## Inputs
 
 | Input           | Type         | Default                        | Range        | Description                                        |
 | --------------- | ------------ | ------------------------------ | ------------ | -------------------------------------------------- |
