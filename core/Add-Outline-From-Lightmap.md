@@ -1,14 +1,11 @@
 # Add-Outline-From-Lightmap
 
 <div style="display: flex; gap: 20px; align-items: flex-start;">
-
-
   <div style="flex: 7;">
     <p>
       Node Add Outline From Lightmap is used to quickly create an outline material similar to Add Outline, but it is designed to work in combination with Set Color From Lightmap for faster workflow and setup.
     </p>
   </div>
-
   <div style="flex: 3;">
     <img src="assets\Add_Outline_From_Lightmap.png" style="width:100%; border-radius:8px;">
   </div>
@@ -43,7 +40,6 @@ Standard shader output.
     <p><b>Outline Off</b></p>
     <img src="assets\Add_Outline_From_Lightmap_Off.png" style="width:100%; border-radius:8px;">
   </div>
-
   <div style="flex:1; text-align:center;">
     <p><b>Outline On</b></p>
     <img src="assets\Add_Outline_From_Lightmap_On.png" style="width:100%; border-radius:8px;">

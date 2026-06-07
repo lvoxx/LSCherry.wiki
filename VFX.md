@@ -1,6 +1,8 @@
-# VFX
+# LSCherry — VFX
 
-VFX nodes provide special visual effects shaders for non-standard rendering scenarios.
+**Menu path:** `Add Shader > LSCherry > VFX`
 
-* [Blueprint Shader](./Blueprint-Shader)
-* [Hologram Shader](./Hologram-Shader)
+Special-effect shaders for dramatic visual styles. These are complete, standalone materials — connect their `Shader` output directly to a Material Output node.
+
+- [Blueprint Shader](./Blueprint-Shader)
+- [Hologram Shader](./Hologram-Shader)

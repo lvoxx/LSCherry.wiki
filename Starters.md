@@ -1,20 +1,15 @@
-# Starters → Strinova
+# LSCherry — Starters
 
-Starter nodes provide pre-configured setups and texture resolvers for Strinova-style character shading, organized by body part.
+**Menu path:** `Add Shader > LSCherry > Starters`
 
-* [Body Starter](./Body-Starter)
-* [Body Textures Resolver](./Body-Textures-Resolver)
-* [Face Starter](./Face-Starter)
-* [Face Textures Resolver](./Face-Textures-Resolver)
-* [Hair Starter](./Hair-Starter)
-* [Hair Textures Resolver](./Hair-Textures-Resolver)
-* [Mask 1 Range Body Bundle](./Mask-1-Range-Body-Bundle)
-* [Mask 1 Range Hair Bundle](./Mask-1-Range-Hair-Bundle)
-* [Mask 2 Range Body Bundle](./Mask-2-Range-Body-Bundle)
-* [Mask 2 Range Hair Bundle](./Mask-2-Range-Hair-Bundle)
-* [Matcap Resolver](./Matcap-Resolver)
-* [Shadow Body Bundle](./Shadow-Body-Bundle)
-* [Shadow Hair Bundle](./Shadow-Hair-Bundle)
-* [Skin Starter](./Skin-Starter)
-* [SSS Body Bundle](./SSS-Body-Bundle)
-* [SSS Hair Bundle](./SSS-Hair-Bundle)
+Ready-to-use starter material setups. Each starter is a complete, pre-wired shader for a specific character or asset type — designed as a starting point to customize rather than build from scratch.
+
+- [Aether Gazor](./Starters-Aether-Gazor)
+- [Genshin Impact](./Starters-Genshin-Impact)
+- [Honkai Impact 3](./Starters-Honkai-Impact-3)
+- [Honkai StarRail](./Starters-Honkai-StarRailr)
+- [Project Snow](./Starters-Project-Snow)
+- [Punishing Gray Raven](./Starters-Punishing-Gray-Raven)
+- [Strinova](./Starters-Strinova)
+- [Wuthering Waves](./Starters-Wuthering-Waves)
+- [Zenless Zone Zero](./Starters-Zenless-Zone-Zero)

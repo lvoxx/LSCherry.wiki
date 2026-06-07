@@ -1,17 +1,14 @@
 # Add-Outline
 
 <div style="display: flex; gap: 20px; align-items: flex-start;">
-
-
   <div style="flex: 7;">
     <p>
-      Node Add Outline is used to quickly create an outline material. It ignores surfaces facing the camera and renders only the backface culling.
+      Adds a camera-space outline to the mesh using normal/depth edge detection.
     </p>
     <p>
-    It is commonly used together with the geometry nodes LS Outline, LS Outline And Rim, LS Outline And ShrinkWarp, and LS Outline By Distance.
+    It is commonly used together with LS Outline, LS Outline And Rim, LS Outline And ShrinkWarp, and LS Outline By Distance geometry nodes.
     </p>
   </div>
-
   <div style="flex: 3;">
     <img src="assets\Add_Outline.png" style="width:100%; border-radius:8px;">
   </div>
@@ -43,7 +40,6 @@ Standard shader output.
     <p><b>Outline Off</b></p>
     <img src="assets\Add_Outline_Off.png" style="width:100%; border-radius:8px;">
   </div>
-
   <div style="flex:1; text-align:center;">
     <p><b>Outline On</b></p>
     <img src="assets\Add_Outline_On.png" style="width:100%; border-radius:8px;">
