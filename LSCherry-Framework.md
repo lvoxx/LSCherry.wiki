@@ -2,23 +2,23 @@
 
 ## Core
 
-* [Rim Core](https://github.com/lvoxx/LSCherry/wiki/Rim-Core)
-* [Toon Core](https://github.com/lvoxx/LSCherry/wiki/Toon-Core)
-* [Add Outline](https://github.com/lvoxx/LSCherry/wiki/Add-Outline)
 * [Add Outline From Lightmap](https://github.com/lvoxx/LSCherry/wiki/Add-Outline-From-Lightmap)
+* [Add Outline](https://github.com/lvoxx/LSCherry/wiki/Add-Outline)
 * [Emission Mask](https://github.com/lvoxx/LSCherry/wiki/Emission-Mask)
-* [Specular Core](https://github.com/lvoxx/LSCherry/wiki/Specular-Core)
-* [Reflective Toon](https://github.com/lvoxx/LSCherry/wiki/Reflective-Toon)
-* [Toon Dot](https://github.com/lvoxx/LSCherry/wiki/Toon-Dot)
-* [Simple Toon Dot](https://github.com/lvoxx/LSCherry/wiki/Simple-Toon-Dot)
-* [Simple Back Toon Dot](https://github.com/lvoxx/LSCherry/wiki/Simple-Back-Toon-Dot)
 * [Inverted Toon Dot](https://github.com/lvoxx/LSCherry/wiki/Inverted-Toon-Dot)
+* [Reflective Toon](https://github.com/lvoxx/LSCherry/wiki/Reflective-Toon)
+* [Rim Core](https://github.com/lvoxx/LSCherry/wiki/Rim-Core)
+* [Simple Back Toon Dot](https://github.com/lvoxx/LSCherry/wiki/Simple-Back-Toon-Dot)
+* [Simple Toon Dot](https://github.com/lvoxx/LSCherry/wiki/Simple-Toon-Dot)
+* [Specular Core](https://github.com/lvoxx/LSCherry/wiki/Specular-Core)
 * [Specular Dot](https://github.com/lvoxx/LSCherry/wiki/Specular-Dot)
-* [Toon Ray](https://github.com/lvoxx/LSCherry/wiki/Toon-Ray)
 * [Toon 3S](https://github.com/lvoxx/LSCherry/wiki/Toon-3S)
-* [Toon Spec](https://github.com/lvoxx/LSCherry/wiki/Toon-Spec)
+* [Toon Core](https://github.com/lvoxx/LSCherry/wiki/Toon-Core)
+* [Toon Dot](https://github.com/lvoxx/LSCherry/wiki/Toon-Dot)
 * [Toon Glossy](https://github.com/lvoxx/LSCherry/wiki/Toon-Glossy)
 * [Toon Metal](https://github.com/lvoxx/LSCherry/wiki/Toon-Metal)
+* [Toon Ray](https://github.com/lvoxx/LSCherry/wiki/Toon-Ray)
+* [Toon Spec](https://github.com/lvoxx/LSCherry/wiki/Toon-Spec)
 
 ---
 
