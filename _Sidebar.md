@@ -8,7 +8,7 @@
 
 ## [Core](./Core)
 * [Add Outline From Lightmap](./Add-Outline-From-Lightmap)
-* [Add Outline](./Add-Outline)
+* [Add Outline](./core/Add-Outline.md)
 * [Emission Mask](./Emission-Mask)
 * [Inverted Toon Dot](./Inverted-Toon-Dot)
 * [Reflective Toon](./Reflective-Toon)
