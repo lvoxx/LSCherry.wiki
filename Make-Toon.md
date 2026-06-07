@@ -1,1 +1,186 @@
-# Make-Toon
+## Make Toon
+
+This is one of the key cores of LSCherry, equivalent to Blender's Principled BSDF when starting a material. You can adjust the sockets in this node to create basic shading as needed.
+
+> The "Make Toon" node using Core is only for the ___EEVEE___ engine. If you want to use it for Cycles, switch to Dot mode or use Make Ray.
+
+![ảnh](https://github.com/user-attachments/assets/ea8a5c16-5a32-44ee-b2de-5c270acb0ea3)
+
+### Core
+
+**Base Color**: The basic color (texture) of the object. The default is red.
+
+**Shadow Color(1)**: The shadow color, representing the darker part of the toon. The default is #750000 (similar to Crimson).
+
+![1](https://github.com/user-attachments/assets/829a5b0d-06d4-4497-8ec5-8b5aa57b2558)
+
+> **Note**: This color socket is independent of the environment. When World Color is enabled, the color will be blended according to the mechanism. The default final color is calculated as:  
+  **Final Color** = Combine((R-base + R-blend) / 2, (G-base + G-blend) / 2, (B-base + B-blend) / 2).  
+
+**SSS Color(2)**: The transition color between the light ramp and the dark ramp, similar to [Subsurface Scattering](https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/sss.html). The default is #E06600 (similar to Orange).
+
+![1](https://github.com/user-attachments/assets/c2f9e9b8-3f5a-47e5-b5a3-3a1b92bb77fd)
+
+**Rim Color(2)**: The color separating the object from the environment. The default is white.
+
+![1](https://github.com/user-attachments/assets/dafbe55c-7ec1-45d2-bb4c-9f113f6bb449)
+_Rim Strength has been set to 1 to improve visual, default is 0.1_
+
+### DOT
+**Back Color(2)**: This section can only be used in combination with the geometry modifier **Core.LSCherryProvider**, and set "Mix Core And Dot" to 1.0. It allows controlling Rim Light based on a vector, which can be either the Sun or an Axis object with vector (0, 0, -1).
+
+![1](https://github.com/user-attachments/assets/34affd58-58be-472c-a450-398620f5b7a7)
+
+### General
+**Rim Strength**: Controls the intensity of the rim light effect.
+* Range: 0.000 to 1.000
+* Default: 0.100
+
+![1](https://github.com/user-attachments/assets/6b09d565-cb40-4802-bf1e-107c5562230e)
+
+**Rim Size**: Adjusts the size of the rim light effect on the object.
+* Range: 0.000 to 1.000
+* Default: 0.300
+
+![1](https://github.com/user-attachments/assets/b0c4dab0-9bce-4daf-9418-5a5233b51cfd)
+
+**Roughness**: Sets the roughness value for the rim light, influencing its softness. Not so much used in most case.
+* Range: 0.000 to 1.000
+* Default: 0.000
+
+![1](https://github.com/user-attachments/assets/e9517d2d-870e-464d-8b17-16a0d1f43e3e)
+
+**Pattern**: Applies patterns to the Diffuse, with the default color set to white. The intensity of the effect depends on the input value; the smaller the value, the stronger the effect. This socket is useful for hand-drawn shading styles such as cross-hatching, hatching, stippling, contour hatching, scribbling, and more.
+* Range: Black to White
+* Default: White
+
+![ảnh](https://github.com/user-attachments/assets/1e55990c-baed-47f1-a6aa-5a7ff80b5c6a)
+
+**Emission**:
+Sets the color of the emission effect. If black, the emission is disabled.
+Learn more: 
+> [Emission node](https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/emission.html)
+
+**Emission Strength**:
+Determines the brightness of the emission.
+* Range: 0.000 to ∞
+* Default: 1.000
+
+**Alpha**:
+Controls the transparency of the material. Learn more:
+> [Transparent node](https://docs.blender.org/manual/vi/dev/render/shader_nodes/shader/transparent.html)
+
+* Range: 0.000 (fully transparent) to 1.000 (fully opaque)
+* Default: 1.000
+
+**Normal**
+This section allows detailed control of normal mapping. Additional options may appear based on connected nodes.
+
+* Default: bluey-purple colours or #8080FF
+
+Learn more:
+
+> [Normal Map Node](https://docs.blender.org/manual/en/latest/render/shader_nodes/vector/normal_map.html)
+
+> [Introduction to normal maps (bump mapping)](https://docs.unity3d.com/Manual/StandardShaderMaterialParameterNormalMap.html)
+
+### Styles
+Ramp Style allows adjusting the shading of the ramp using three nodes: Toon Style, SSS Style, and Back Style. The inputs of the nodes are marked as normal but are not actually normal because Blender currently does not allow input sockets to be of a [Map](https://www.geeksforgeeks.org/introduction-to-map-data-structure/#what-is-map-data-structure) type. It is recommended to **manually input a value into the socket** instead of dragging and connecting it to avoid rendering errors in Blender.
+
+![image](https://github.com/user-attachments/assets/f8b210ae-d2f8-4341-992b-4dbec7fad25e)
+
+**Toon Style**
+
+The "Toon Style" node controls the main ramp shaded onto the object by light or the vector (dot) shading.
+
+* Size: Size of shadow. Default 1.0.
+* Smooth: Smoothness between shadow and bright ramp. Default 0.15.
+* Soft Shadow Fac: smoothness inside bright ramp. Default 0.0.
+* Mix With Fresnel: mixing with stylized fresnel. Default 0.0. 
+
+![1](https://github.com/user-attachments/assets/68b5cea3-a4d2-49e3-a129-db065ade4796)
+
+**SSS Style**
+
+The "SSS Style" node controls the color transition ramp between dark and light shaded onto the object. **It does not apply to objects without a gradient between dark and light**.
+
+* Smooth: Smoothness of SSS shading. Default is 0.15
+* SSS Intensity: SSS color value, should be control by SSS Color rather than this. Default is 5.0.
+
+![1](https://github.com/user-attachments/assets/76b728e2-6d17-4a5b-a794-3a5763ad5876)
+
+**Back Style**
+
+The "Back Style" node controls the ramp on the back of the object, usually the dark area, to add detail to the object. It only applies to the Dot mechanism and is not used for Core.
+
+![1](https://github.com/user-attachments/assets/56a92501-01a2-42fd-9469-f89e2a9d1212)
+
+### Others
+
+**Other Layer** (Removed since v1.1.5)
+
+Used to override all layers in "Make Toon," including custom ramps, if you don't want to use Combined afterward.
+
+![ảnh](https://github.com/user-attachments/assets/0fb8385f-96ce-4703-94a7-8d081d9c9a07)
+
+**Custom Ramp**
+
+Used to adjust the ramp in a custom direction other than Core and Dot. Note: Be careful when using this, as it may not produce the desired result when applied to World Color.
+
+![ảnh](https://github.com/user-attachments/assets/c296613f-723c-4b2c-9297-3158159e735e)
+
+### Config
+
+This is where global configs are stored and should only be modified when applying them to the main project after setup (useful if already imported into localized all). Avoid using drivers here due to CPU resource consumption issues.
+
+**Blend Base And Custom Ramp**
+
+Used to blend the ramp between the base and custom areas where **Enable Custom Ramp** is activated.
+
+![1](https://github.com/user-attachments/assets/da372311-ccbe-4bd0-a7b9-4dd39a2eb10c)
+
+**Mix Core And Dot**
+
+Used to mix between Core and Dot modes; it's best to apply a value of 0 or 1.
+
+![1](https://github.com/user-attachments/assets/670cb3d7-f062-405f-84de-d295e54dd582)
+
+**Value Enhance**
+
+Used to enhance the raw dark shading area before applying Ramp Style.  
+
+___Note:___ Do not set to 1, as white × color = color with value above 1.
+
+![1](https://github.com/user-attachments/assets/79bdcbd9-1903-4b6a-9d49-a8de750dd4f2)
+
+**World Color**
+
+Allows the world's color to affect the entire object, including Base, Shadow, Rim, and Back Color. It is usually used with the **World Color Provider** node to perform color blending, with a default value of 1. If **World Color Enable** = 0, a multiplication effect is applied to the object.  
+
+Currently, Blender does not have a node to retrieve the average world color, but you can check out Goo Engine.
+
+![1](https://github.com/user-attachments/assets/c8d123b1-6565-4bcd-95a9-d14f2f190863)
+
+---
+
+## Ray Toon
+
+This is an alternative solution to **Make Toon** that does not use **Dot** and relies on the environment. While it almost resolves the drawbacks of **Make Toon**, it is more limited in terms of easy customization.  
+
+If you don't have a powerful enough GPU, such as a NVIDIA GeForce GTX 1050, AMD Radeon RX 560, or lower, consider avoiding this shading workflow.
+
+![ảnh](https://github.com/user-attachments/assets/d1508d56-affe-449b-8d9a-f2933a19dbca)
+
+---
+
+# Other Core
+
+---
+
+# Custom Ramp
+
+---
+
+# Note:
+(1). To temporarily disable this socket, set the color to **white**.
+(2). To temporarily disable this socket, set the color to **black**.
