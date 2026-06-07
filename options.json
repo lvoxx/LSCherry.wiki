@@ -1,0 +1,34 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [],
+    "order": [
+      "Add-Outline-From-Lightmap.md",
+      "Add-Outline.md",
+      "Emission-Mask.md",
+      "Inverted-Toon-Dot.md",
+      "Reflective-Toon.md",
+      "Rim-Core.md",
+      "Simple-Back-Toon-Dot.md",
+      "Simple-Toon-Dot.md",
+      "Specular-Core.md",
+      "Specular-Dot.md",
+      "Toon-3S.md",
+      "Toon-Core.md",
+      "Toon-Dot.md",
+      "Toon-Glossy.md",
+      "Toon-Metal.md",
+      "Toon-Ray.md",
+      "Toon-Spec.md"
+    ]
+  },
+  "separator": "Core",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
