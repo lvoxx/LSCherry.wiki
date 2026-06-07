@@ -10,7 +10,7 @@
   </div>
 
   <div style="flex: 3;">
-    <img src="..\assets\Add_Outline_From_Lightmap.png" style="width:100%; border-radius:8px;">
+    <img src="assets\Add_Outline_From_Lightmap.png" style="width:100%; border-radius:8px;">
   </div>
 
 </div>
@@ -41,15 +41,15 @@ Standard shader output.
 <div style="display:flex; gap:10px;">
   <div style="flex:1;">
     <p><b>Outline Off</b></p>
-    <img src="..\assets\Add_Outline_From_Lightmap_Off.png" style="width:100%; border-radius:8px;">
+    <img src="assets\Add_Outline_From_Lightmap_Off.png" style="width:100%; border-radius:8px;">
   </div>
 
   <div style="flex:1;">
     <p><b>Outline On</b></p>
-    <img src="..\assets\Add_Outline_From_Lightmap_On.png" style="width:100%; border-radius:8px;">
+    <img src="assets\Add_Outline_From_Lightmap_On.png" style="width:100%; border-radius:8px;">
   </div>
 </div>
 
 ## Nodes Example
 
-<img src="..\assets\Add_Outline_From_Lightmap_Setup.png" style="width:100%; border-radius:8px;">
+<img src="assets\Add_Outline_From_Lightmap_Setup.png" style="width:100%; border-radius:8px;">
