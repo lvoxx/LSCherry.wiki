@@ -1,0 +1,1 @@
+This is Genshin Impact package
