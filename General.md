@@ -1,5 +1,7 @@
-# General
+# LSCherry — General
 
-General nodes provide foundational utility functions used across the LSCherry framework.
+**Menu path:** `Add Shader > LSCherry > General`
+
+General-purpose utility nodes that don't belong to a specific shading category.
 
 - [World Color Provider](./World-Color-Provider)
