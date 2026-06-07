@@ -5,7 +5,8 @@
     "category-1": "{{{subitems}}}\n"
   },
   "rules": {
-    "exclude": [
+    "exclude": [],
+    "order": [
       "Add-Outline-From-Lightmap.md",
       "Add-Outline.md",
       "Emission-Mask.md",
@@ -23,9 +24,6 @@
       "Toon-Metal.md",
       "Toon-Ray.md",
       "Toon-Spec.md"
-    ],
-    "order": [
-      "Home.md"
     ]
   },
   "separator": "core",
