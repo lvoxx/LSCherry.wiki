@@ -50,18 +50,18 @@ Mix Invert Light and View
 
 #### InvL Output
 
-Invert Light (Sun vector always point to 0,0,-1)
+Invert Light Vector
 
 <img src="assets\core\Inverted_Toon_InvL.png" style="width:100%; border-radius:8px;">
 
 #### Face to global X axis Output
 
-Vector (0,0,-1) faces to X axis
+Invert Vector faces to X axis
 
 <img src="assets\core\Inverted_Toon_Dot_Face2X.png" style="width:100%; border-radius:8px;">
 
 #### Face to global Y axis Output
 
-Vector (0,0,-1) faces to Y axis
+Invert Vector faces to Y axis
 
 <img src="assets\core\Inverted_Toon_Dot_Face2Y.png" style="width:100%; border-radius:8px;">
