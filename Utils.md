@@ -1,8 +1,25 @@
-# Utils
+# LSCherry — Utils
 
-**Menu path:** `Add Shader > LSCherry > Utils`
+**Menu path:** `Add Shader > LSCherry > Utils (and the Procedural / Ramp Style / BNodes subgroups)`
 
-Utility nodes organized into five sub-categories. These are lower-level building blocks consumed by higher-level LSCherry nodes and useful as standalone utilities in any shader.
+> 63 node(s) in this category. Socket types, defaults and ranges below are extracted directly from the compiled node source — they are the ground truth.
+
+The toolbox layer. Sub-groups: **BNodes** (boolean/logic + small math and attribute helpers), **Procedural** (face/nose ramps, skin detail `SST1:` set, pantyhose, fresnel, wave texture), **Ramp Style** (vectors that reshape toon/SSS/back ramps), **Separator** (lightmap channel splitting, number packing, PBR→toon conversion), and **Normal** helpers. These are wired *into* the bigger shaders rather than used stand-alone.
+
+> Note: the Separator group ships with the folder name `seperator` and the Ramp Style and Separator nodes appear directly under **LSCherry > Utils** in the menu (see each node's *Menu* line for the exact path).
+
+## When to use it
+
+- Splitting a packed lightmap into its shadow / specular / AO channels.
+- Driving anime face shadows from an SDF face map.
+- Adding procedural skin detail (pores, freckles, moles, veins) via the `SST1:` nodes.
+- Boolean/comparison logic to switch shader branches.
+
+## How to use it
+
+1. Pick the sub-group that matches your need (see each node's `Menu` line).
+2. Most Separator nodes take a texture/color and emit several derived channels.
+3. Ramp Style nodes output a style vector that plugs into the matching `* Style` input of `Make Toon` / `Toon3S`.
 
 ## BNodes
 

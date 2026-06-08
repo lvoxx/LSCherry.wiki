@@ -44,13 +44,41 @@
 - [Anisotropic Spherical](./Anisotropic-Spherical)
 - [Brush Set](./Brush-Set)
 - [Brushed Chrome](./Brushed-Chrome)
-- ...
+- [Checker Hatching Pattern](./Checker-Hatching-Pattern)
+- [Diagonal Stripe Pattern](./Diagonal-Stripe-Pattern)
+- [Dot Hatching Pattern](./Dot-Hatching-Pattern)
+- [Half Checker Hatching Pattern](./Half-Checker-Hatching-Pattern)
+- [Kristof Dedene Painted Pattern](./Kristof-Dedene-Painted-Pattern)
+- [Line Hatching Pattern](./Line-Hatching-Pattern)
+- [Painted Pattern 001](./Painted-Pattern-001)
+- [Painted Pattern 002](./Painted-Pattern-002)
+- [Painted Pattern 003](./Painted-Pattern-003)
+- [Painted Pattern 004](./Painted-Pattern-004)
+- [Painted Pattern 005](./Painted-Pattern-005)
+- [Painted Pattern 006](./Painted-Pattern-006)
+- [Scratch Pattern](./Scratch-Pattern)
+- [Smooth Metal](./Smooth-Metal)
+- [Watercolor Pattern 001](./Watercolor-Pattern-001)
+- [Watercolor Pattern 002](./Watercolor-Pattern-002)
+- [Watercolor Pattern 003](./Watercolor-Pattern-003)
 
 ## [Post-Production](./Post-Production)
 
 - [Add Core Specular](./Add-Core-Specular)
 - [Add Dot Specular](./Add-Dot-Specular)
-- ...
+- [Add Frequent Hair Highlight](./Add-Frequent-Hair-Highlight)
+- [Add Highlight From Lightmap](./Add-Highlight-From-Lightmap)
+- [Add Highlight From Spheremap](./Add-Highlight-From-Spheremap)
+- [Add Highlight](./Add-Highlight)
+- [Add Invert Tint V Body](./Add-Invert-Tint-V-Body)
+- [Add Random Toon Highlight](./Add-Random-Toon-Highlight)
+- [Add Specular](./Add-Specular)
+- [Add Tint V Body](./Add-Tint-V-Body)
+- [Add Toon Highlight](./Add-Toon-Highlight)
+- [Disable All Shader](./Disable-All-Shader)
+- [Quick To Filmic](./Quick-To-Filmic)
+- [Random Color](./Random-Color)
+- [Standard To Filmic](./Standard-To-Filmic)
 
 ## [General](./General)
 
@@ -86,31 +114,73 @@
 
 ## [Utils](./Utils)
 
-### [BNodes](./Utils-BNodes)
+### BNodes
 
 - [A To B](./A-To-B)
 - [And](./And)
+- [Background Color](./Background-Color)
+- [Blend Dark](./Blend-Dark)
+- [Blend It](./Blend-It)
+- [Blend Light](./Blend-Light)
+- [Default Attribute Alpha](./Default-Attribute-Alpha)
+- [Default Attribute Color](./Default-Attribute-Color)
+- [Default Attribute Fac](./Default-Attribute-Fac)
+- [Default Attribute Vector](./Default-Attribute-Vector)
+- [From A To B](./From-A-To-B)
+- [Limit Color Value](./Limit-Color-Value)
+- [Nand](./Nand)
+- [Nor](./Nor)
+- [Not](./Not)
 - [Or](./Or)
-- ...
+- [Use Override](./Use-Override)
+- [Value Enhance](./Value-Enhance)
+- [World Color](./World-Color)
+- [Xnor](./Xnor)
+- [Xor](./Xor)
 
-### [Procedural](./Utils-Procedural)
+### Procedural
 
 - [Build Face Normal](./Build-Face-Normal)
-- ...
+- [Build Face Ramp](./Build-Face-Ramp)
+- [Build Nose Ramp](./Build-Nose-Ramp)
+- [Build Ramp From Map](./Build-Ramp-From-Map)
+- [Face Normal Builder](./Face-Normal-Builder)
+- [Face Ramp Builder](./Face-Ramp-Builder)
+- [Face Ramp Vector Provider](./Face-Ramp-Vector-Provider)
+- [Metal Ramp](./Metal-Ramp)
+- [Mix Transparent VFX](./Mix-Transparent-VFX)
+- [Nose Ramp Builder](./Nose-Ramp-Builder)
+- [Rim Metal Ramp](./Rim-Metal-Ramp)
+- [Simple Pantyhose Type 1](./Simple-Pantyhose-Type-1)
+- [Simple Pantyhose Type 2](./Simple-Pantyhose-Type-2)
+- [Simple Skin Type 1](./Simple-Skin-Type-1)
+- [SST1](./SST1)
+- [Stylized Fresnel](./Stylized-Fresnel)
+- [XY Wave Texture](./XY-Wave-Texture)
 
-### [Ramp Style](./Utils-Ramp-Style)
+### Ramp Style
 
 - [Back Style](./Back-Style)
 - ...
 
-### [Separator](./Utils-Separator)
+### Separator
 
-- [Color Selector](./Color-Selector)
-- ...
+- [Back Style](./Back-Style)
+- [SSS Harden](./SSS-Harden)
+- [SSS Style](./SSS-Style)
+- [Toon Harden](./Toon-Harden)
+- [Toon Style](./Toon-Style)
 
 ---
 
 ## [VFX](./VFX)
 
-- [Blueprint Shader](./Blueprint-Shader)
-- [Hologram Shader](./Hologram-Shader)
+- [Color Selector](./Color-Selector)
+- [Combined To Shader](./Combined-To-Shader)
+- [Convert 0–255 To 0–1](./Convert-0-255-To-0-1)
+- [Number Compress](./Number-Compress)
+- [Number Extract](./Number-Extract)
+- [Number Sequence](./Number-Sequence)
+- [Set Color From Lightmap](./Set-Color-From-Lightmap)
+- [To Oxy](./To-Oxy)
+- [Toonify PBR Colors](./Toonify-PBR-Colors)
