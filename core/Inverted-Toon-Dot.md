@@ -5,7 +5,7 @@ Halftone dot pattern placed in the lit areas instead of the shadows.
 **Menu:** `Add Shader > LSCherry > Core > Inverted Toon Dot`
 
 > [!IMPORTANT]  
-> The object modifier must has Core.LSCherryProvider geometry node.
+> The object modifier must has Core.LSCherryProvider geometry node. Connect A Sun object to Back Light Dot socket in Core.LSCherryProvider.
 
 <img src="assets\core\Inverted_Toon_Dot.png" style="width:100%; border-radius:8px;">
 
