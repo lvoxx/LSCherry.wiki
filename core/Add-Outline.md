@@ -11,6 +11,10 @@ It is commonly used together with LS Outline, LS Outline And Rim, LS Outline And
 > [!TIP]
 > You can combine it with Set Color From Lightmap to generate different colors across multiple surfaces.
 
+> [!IMPORTANT]  
+> The object modifier must has one of these LS Outline, LS Outline And Rim, LS Outline And ShrinkWarp, or LS Outline By Distance geometry node.
+
+
 ## Inputs
 
 | Input           | Type         | Default                        | Range        | Description                                        |

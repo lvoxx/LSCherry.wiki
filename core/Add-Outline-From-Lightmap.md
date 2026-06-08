@@ -6,6 +6,9 @@ Outline whose color is driven per-region by a lightmap + a 5-stop ramp, so diffe
 
 <img src="assets\core\Add_Outline_From_Lightmap.png" style="width:100%; border-radius:8px;">
 
+> [!IMPORTANT]  
+> The object modifier must has one of these LS Outline, LS Outline And Rim, LS Outline And ShrinkWarp, or LS Outline By Distance geometry node.
+
 ## Inputs
 
 | Input           | Type         | Default            | Range        | Description                                                            |
