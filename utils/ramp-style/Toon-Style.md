@@ -1,1 +1,40 @@
 # Toon-Style
+
+Outputs a style vector that reshapes the toon ramp.
+
+**Menu:** `Add Shader > LSCherry > Utils > Ramp Style > Toon Style`
+
+> [!NOTE]
+> Plug the `Toon Style` vector output into the matching `Toon Style` input of `Make Toon` / `Toon3S` (or any node that accepts a Ramp Style vector). Enable `Disable Toon Style` to bypass the styling. `Fresnel (Required)` must be connected.
+
+<img src="assets\utils\ramp-style\Toon_Style.png" style="width:100%; border-radius:8px;">
+
+## Inputs
+
+| Input                | Type    | Default   | Range        | Description                                                                  |
+| -------------------- | ------- | --------- | ------------ | --------------------------------------------------------------------------- |
+| `Disable Toon Style` | Boolean | Off       | —            | Bypass the toon ramp styling.                                               |
+| `Shading`            | Float   | 1         | -1 – 1       | Incoming shading/lighting term used by this node.                           |
+| `Fresnel (Required)` | Float   | 0         | -1 – 1       | Scalar value.                                                              |
+| `Toon Style`         | Vector  | (0, 0, 0) | -∞ – ∞       | Ramp-style vector selecting the toon band shaping (from a Ramp Style node).|
+| `Size`               | Float   | 1         | 0–1 (factor) | Size of the feature (dot, cell, highlight, …); larger values enlarge it.    |
+| `Smooth`             | Float   | 0.1       | 0–1 (factor) | Softness of the transition edge — 0 is a hard toon step, higher feathers it.|
+| `Soft Shading Fac`   | Float   | 0         | 0–1 (factor) | Scalar value.                                                             |
+| `Mix With Fresnel`   | Float   | 0         | 0–1 (factor) | Scalar value.                                                             |
+
+## Outputs
+
+| Output       | Type   | Description                                                                  |
+| ------------ | ------ | --------------------------------------------------------------------------- |
+| `Shading`    | Float  | Incoming shading/lighting term used by this node.                           |
+| `Toon Style` | Vector | Ramp-style vector selecting the toon band shaping (from a Ramp Style node). |
+
+## Example
+
+#### Before
+
+<img src="assets\utils\ramp-style\Toon_Style_Before.png" style="width:100%; border-radius:8px;">
+
+#### After
+
+<img src="assets\utils\ramp-style\Toon_Style_After.png" style="width:100%; border-radius:8px;">
