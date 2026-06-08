@@ -1,1 +1,19 @@
 # Face-Textures-Resolver
+
+Wires the standard face texture set into the face shader.
+
+**Menu:** `Add Shader > LSCherry > Starters > Strinova > Strinova: Face Textures Resolver`
+
+> [!NOTE]
+> Plug this resolver's outputs into `Strinova: Face Starter`. It has no inputs — it loads the standard Strinova face texture set and exposes the base color and custom ramp.
+
+## Inputs
+
+_None._
+
+## Outputs
+
+| Output        | Type         | Description                                                     |
+| ------------- | ------------ | ------------------------------------------------------------- |
+| `Base Color`  | Color (RGBA) | The surface's lit (fully-illuminated) albedo color.            |
+| `Custom Ramp` | Color (RGBA) | User-supplied ramp color that overrides the built-in toon ramp. |

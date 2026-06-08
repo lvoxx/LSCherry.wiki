@@ -18,3 +18,4 @@ Starter nodes provide pre-configured setups and texture resolvers for Strinova-s
 * [Skin Starter](./Starters-Strinova-Skin-Starter)
 * [SSS Body Bundle](./Starters-Strinova-SSS-Body-Bundle)
 * [SSS Hair Bundle](./Starters-Strinova-SSS-Hair-Bundle)
+* [Weapon Starter](./Starters-Strinova-Weapon-Starter)
