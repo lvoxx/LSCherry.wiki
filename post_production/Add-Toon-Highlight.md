@@ -11,16 +11,16 @@ Adds a hard, toon-stepped highlight.
 
 ## Inputs
 
-| Input      | Type         | Default      | Range        | Description                                                                                     |
-| ---------- | ------------ | ------------ | ------------ | ----------------------------------------------------------------------------------------------- |
-| `Fac`      | Float        | 1            | 0–1 (factor) | Blend factor (0 = first/original input, 1 = full effect).                                       |
-| `Combined` | Color (RGBA) | (0, 0, 0, 1) | —            | Flat combined color (all shading baked into RGB), ready for compositing or further color work.  |
-| `Shading`  | Float        | 1            | 0–1 (factor) | Incoming shading/lighting term used by this node.                                               |
-| `Color`    | Color (RGBA) | (1, 1, 1, 1) | —            | Color input/output for this operation.                                                          |
-| `Pattern`  | Color (RGBA) | (1, 1, 1, 1) | —            | Pattern color/mask multiplied into the surface (connect a Plugin pattern node here).            |
+| Input      | Type         | Default      | Range        | Description                                                                                    |
+| ---------- | ------------ | ------------ | ------------ | ---------------------------------------------------------------------------------------------- |
+| `Fac`      | Float        | 1            | 0–1 (factor) | Blend factor (0 = first/original input, 1 = full effect).                                      |
+| `Combined` | Color (RGBA) | (0, 0, 0, 1) | —            | Flat combined color (all shading baked into RGB), ready for compositing or further color work. |
+| `Shading`  | Float        | 1            | 0–1 (factor) | Incoming shading/lighting term used by this node.                                              |
+| `Color`    | Color (RGBA) | (1, 1, 1, 1) | —            | Color input/output for this operation.                                                         |
+| `Pattern`  | Color (RGBA) | (1, 1, 1, 1) | —            | Pattern color/mask multiplied into the surface (connect a Plugin pattern node here).           |
 
 ## Outputs
 
-| Output     | Type         | Description                                                                                     |
-| ---------- | ------------ | ----------------------------------------------------------------------------------------------- |
-| `Combined` | Color (RGBA) | Flat combined color (all shading baked into RGB), ready for compositing or further color work.  |
+| Output     | Type         | Description                                                                                    |
+| ---------- | ------------ | ---------------------------------------------------------------------------------------------- |
+| `Combined` | Color (RGBA) | Flat combined color (all shading baked into RGB), ready for compositing or further color work. |

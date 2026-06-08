@@ -11,12 +11,12 @@ Fast Standard→Filmic-style conversion of the result for final view.
 
 ## Inputs
 
-| Input      | Type         | Default      | Range | Description                                                                                     |
-| ---------- | ------------ | ------------ | ----- | ----------------------------------------------------------------------------------------------- |
-| `Combined` | Color (RGBA) | (1, 1, 1, 1) | —     | Flat combined color (all shading baked into RGB), ready for compositing or further color work.  |
+| Input      | Type         | Default      | Range | Description                                                                                    |
+| ---------- | ------------ | ------------ | ----- | ---------------------------------------------------------------------------------------------- |
+| `Combined` | Color (RGBA) | (1, 1, 1, 1) | —     | Flat combined color (all shading baked into RGB), ready for compositing or further color work. |
 
 ## Outputs
 
-| Output     | Type         | Description                                                                                     |
-| ---------- | ------------ | ----------------------------------------------------------------------------------------------- |
-| `Combined` | Color (RGBA) | Flat combined color (all shading baked into RGB), ready for compositing or further color work.  |
+| Output     | Type         | Description                                                                                    |
+| ---------- | ------------ | ---------------------------------------------------------------------------------------------- |
+| `Combined` | Color (RGBA) | Flat combined color (all shading baked into RGB), ready for compositing or further color work. |

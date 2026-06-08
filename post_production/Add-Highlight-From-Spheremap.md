@@ -11,16 +11,16 @@ Highlight sampled from a sphere/matcap map (view-locked specular).
 
 ## Inputs
 
-| Input       | Type         | Default            | Range  | Description                                                                                     |
-| ----------- | ------------ | ------------------ | ------ | ----------------------------------------------------------------------------------------------- |
-| `Fac`       | Float        | 1                  | 0–1 (factor) | Blend factor (0 = first/original input, 1 = full effect).                                 |
-| `Combined`  | Color (RGBA) | (0.5, 0.5, 0.5, 1) | —      | Flat combined color (all shading baked into RGB), ready for compositing or further color work.  |
-| `SphereMap` | Float        | 0                  | -∞ – ∞ | Scalar value.                                                                                   |
-| `Color`     | Color (RGBA) | (1, 1, 1, 1)       | —      | Color input/output for this operation.                                                          |
+| Input       | Type         | Default            | Range        | Description                                                                                    |
+| ----------- | ------------ | ------------------ | ------------ | ---------------------------------------------------------------------------------------------- |
+| `Fac`       | Float        | 1                  | 0–1 (factor) | Blend factor (0 = first/original input, 1 = full effect).                                      |
+| `Combined`  | Color (RGBA) | (0.5, 0.5, 0.5, 1) | —            | Flat combined color (all shading baked into RGB), ready for compositing or further color work. |
+| `SphereMap` | Float        | 0                  | -∞ – ∞       | Scalar value.                                                                                  |
+| `Color`     | Color (RGBA) | (1, 1, 1, 1)       | —            | Color input/output for this operation.                                                         |
 
 ## Outputs
 
-| Output     | Type         | Description                                                                                     |
-| ---------- | ------------ | ----------------------------------------------------------------------------------------------- |
-| `Combined` | Color (RGBA) | Flat combined color (all shading baked into RGB), ready for compositing or further color work.  |
-| `Result`   | Color (RGBA) | Computed result of this node.                                                                   |
+| Output     | Type         | Description                                                                                    |
+| ---------- | ------------ | ---------------------------------------------------------------------------------------------- |
+| `Combined` | Color (RGBA) | Flat combined color (all shading baked into RGB), ready for compositing or further color work. |
+| `Result`   | Color (RGBA) | Computed result of this node.                                                                  |

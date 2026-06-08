@@ -11,7 +11,7 @@ Generates a random flat color (per object/material) for blocking and previews.
 
 ## Inputs
 
-| Input  | Type    | Default | Range        | Description                                                                    |
+| Input  | Type    | Default | Range        | Description                                                                   |
 | ------ | ------- | ------- | ------------ | ----------------------------------------------------------------------------- |
 | `Seed` | Integer | 0       | 0 – 10000000 | Random seed; change it to get a different variation of the procedural result. |
 

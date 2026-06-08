@@ -11,13 +11,13 @@ Debug switch that flattens the surface so geometry can be inspected.
 
 ## Inputs
 
-| Input    | Type   | Default | Range        | Description                                                                    |
+| Input    | Type   | Default | Range        | Description                                                                   |
 | -------- | ------ | ------- | ------------ | ----------------------------------------------------------------------------- |
 | `Fac`    | Float  | 0       | 0–1 (factor) | Blend factor (0 = first/original input, 1 = full effect).                     |
 | `Shader` | Shader | —       | —            | Shader stream — connect the surface being processed (in) or pass it on (out). |
 
 ## Outputs
 
-| Output   | Type   | Description                                                                    |
+| Output   | Type   | Description                                                                   |
 | -------- | ------ | ----------------------------------------------------------------------------- |
 | `Shader` | Shader | Shader stream — connect the surface being processed (in) or pass it on (out). |
