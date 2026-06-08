@@ -7,6 +7,9 @@ Ray-based toon shading driven by `Make Ray` for more directional, physical-feeli
 > [!NOTE]
 > Pair this node with the `Make Ray` node — it supplies the ray direction that drives the more directional, physically-grounded toon step.
 
+> [!IMPORTANT]
+> **Cycles Only**.
+
 <img src="assets\core\Toon_Ray.png" style="width:100%; border-radius:8px;">
 
 ## Inputs

@@ -7,6 +7,9 @@ Three-band toon (shallow / mid / deep shadow) with per-band color, scale and wei
 > [!NOTE]
 > Inputs are grouped into collapsible panels in the N-panel: **Shallow**, **Mid**, **Deep**, and **Spec**. Each shadow band has its own color, scale and weight so you can tune the three-step gradient independently.
 
+> [!IMPORTANT]
+> **Cycles only**, this is an expensive shader and can slow down render significantly.
+
 <img src="assets\core\Toon_3S.png" style="width:100%; border-radius:8px;">
 
 ## Inputs
