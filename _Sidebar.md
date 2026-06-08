@@ -4,8 +4,6 @@
 - [LSCherry Framework](./LSCherry-Framework)
 - [Migrate Guide](./Migrate-Guide)
 
----
-
 ## [Core](./Core)
 
 - [Add Outline From Lightmap](./Add-Outline-From-Lightmap)
@@ -84,8 +82,6 @@
 
 - [World Color Provider](./World-Color-Provider)
 
----
-
 ## [Starters](./Starters)
 
 ### [Honkai Impact 3](./Starters-Honkai-Impact-3)
@@ -121,8 +117,6 @@
 - [Strinova-Skin-Starter](./Starters-Strinova-Skin-Starter)
 - [Strinova-SSS-Body-Bundle](./Starters-Strinova-SSS-Body-Bundle)
 - [Strinova-SSS-Hair-Bundle](./Starters-Strinova-SSS-Hair-Bundle)
-
----
 
 ## [Utils](./Utils)
 
@@ -203,8 +197,6 @@
 - [Set Color From Lightmap](./Set-Color-From-Lightmap)
 - [To Oxy](./To-Oxy)
 - [Toonify PBR Colors](./Toonify-PBR-Colors)
-
----
 
 ## [VFX](./VFX)
 
