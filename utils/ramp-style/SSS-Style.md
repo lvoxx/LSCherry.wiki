@@ -5,7 +5,7 @@ Outputs a style vector that reshapes the SSS ramp.
 **Menu:** `Add Shader > LSCherry > Utils > Ramp Style > SSS Style`
 
 > [!NOTE]
-> Plug the `SSS Style` vector output into the matching `SSS Style` input of `Make Toon` / `Toon3S`. Enable `Disable SSS Style` to bypass the styling. Feed the `Toon Style` input only if you are driving the SSS ramp from a Toon Style vector alone.
+> Plug the `SSS Style` vector output into the matching `SSS Style` input of `Make Toon` or any node that accepts a Ramp Style vector. Enable `Disable SSS Style` to bypass the styling. Feed the `Toon Style` input only if you are driving the SSS ramp from a Toon Style vector alone.
 
 <img src="assets\utils\ramp-style\SSS_Style.png" style="width:100%; border-radius:8px;">
 

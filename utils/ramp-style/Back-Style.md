@@ -5,7 +5,7 @@ Outputs a style vector that reshapes the back-face ramp (plug into a `Back Style
 **Menu:** `Add Shader > LSCherry > Utils > Ramp Style > Back Style`
 
 > [!NOTE]
-> Plug the `Back Style` vector output into the matching `Back Style` input of `Make Toon` / `Toon3S`. Enable `Disable Back Style` to bypass the styling. `Fresnel (Required)` must be connected.
+> Plug the `Back Style` vector output into the matching `Back Style` input of `Make Toon` or any node that accepts a Ramp Style vector. Enable `Disable Back Style` to bypass the styling. `Fresnel (Required)` must be connected.
 
 <img src="assets\utils\ramp-style\Back_Style.png" style="width:100%; border-radius:8px;">
 

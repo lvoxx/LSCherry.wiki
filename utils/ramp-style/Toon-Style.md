@@ -5,7 +5,7 @@ Outputs a style vector that reshapes the toon ramp.
 **Menu:** `Add Shader > LSCherry > Utils > Ramp Style > Toon Style`
 
 > [!NOTE]
-> Plug the `Toon Style` vector output into the matching `Toon Style` input of `Make Toon` / `Toon3S` (or any node that accepts a Ramp Style vector). Enable `Disable Toon Style` to bypass the styling. `Fresnel (Required)` must be connected.
+> Plug the `Toon Style` vector output into the matching `Toon Style` input of `Make Toon` or any node that accepts a Ramp Style vector. Enable `Disable Toon Style` to bypass the styling. `Fresnel (Required)` must be connected.
 
 <img src="assets\utils\ramp-style\Toon_Style.png" style="width:100%; border-radius:8px;">
 
