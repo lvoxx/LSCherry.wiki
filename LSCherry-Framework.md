@@ -140,4 +140,27 @@ In the future, there will be an addon to support global configuration, making it
 
 ## Node Conventions
 
-1. 
+1. The output name of the previous node will be carried over as the input of the next node.
+
+2. The framework uses
+   
+   - **Make Toon**
+   - **Simple Toon**
+   - **Simple Make Toon**
+   - **Make Ray**
+   - **Stacked Toon** (the stacked-toon chain: _Stacked Toon Builder → Stack Next Toon → ... → Build Stacked Toon_) as the main central core.
+
+3. The flow chain of LSCherry is:
+
+```
+Textures / Plugins / Style Ramps / Texture Resolvers
+                          ↓
+                        Main
+                          ↓
+                 Post Production (optional)
+                          ↓
+               Combine to Shader (if post-processing is used)
+```
+
+4. For dot product nodes, **Core.LSCherryProvider** is required.
+   It is created through the addon's **AutoSync Provider** mechanism.
