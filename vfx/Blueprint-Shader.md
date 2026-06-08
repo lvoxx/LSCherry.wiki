@@ -28,6 +28,16 @@ Self-contained blueprint/schematic wireframe-reveal surface shader.
 
 ## Outputs
 
-| Output   | Type   | Description                                                                    |
+| Output   | Type   | Description                                                                   |
 | -------- | ------ | ----------------------------------------------------------------------------- |
 | `Shader` | Shader | Shader stream — connect the surface being processed (in) or pass it on (out). |
+
+## Example
+
+#### Outline
+
+<img src="assets\vfx\Blueprint_Shader_Outline.png" style="width:100%; border-radius:8px;">
+
+#### Grid
+
+<img src="assets\vfx\Blueprint_Shader_Grid.png" style="width:100%; border-radius:8px;">
