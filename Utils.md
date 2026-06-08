@@ -81,6 +81,7 @@ The toolbox layer. Sub-groups: **BNodes** (boolean/logic + small math and attrib
 - [Number Compress](./Number-Compress)
 - [Number Extract](./Number-Extract)
 - [Number Sequence](./Number-Sequence)
+- [Separate Lightmap](./Separate-Lightmap)
 - [Set Color From Lightmap](./Set-Color-From-Lightmap)
 - [To Oxy](./To-Oxy)
 - [Toonify PBR Colors](./Toonify-PBR-Colors)
