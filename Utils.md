@@ -4,9 +4,9 @@
 
 > 63 node(s) in this category. Socket types, defaults and ranges below are extracted directly from the compiled node source — they are the ground truth.
 
-The toolbox layer. Sub-groups: **BNodes** (boolean/logic + small math and attribute helpers), **Procedural** (face/nose ramps, skin detail `SST1:` set, pantyhose, fresnel, wave texture), **Ramp Style** (vectors that reshape toon/SSS/back ramps), **Separator** (lightmap channel splitting, number packing, PBR→toon conversion), and **Normal** helpers. These are wired *into* the bigger shaders rather than used stand-alone.
+The toolbox layer. Sub-groups: **BNodes** (boolean/logic + small math and attribute helpers), **Procedural** (face/nose ramps, skin detail `SST1:` set, pantyhose, fresnel, wave texture), **Ramp Style** (vectors that reshape toon/SSS/back ramps), **Separator** (lightmap channel splitting, number packing, PBR→toon conversion), and **Normal** helpers. These are wired _into_ the bigger shaders rather than used stand-alone.
 
-> Note: the Separator group ships with the folder name `seperator` and the Ramp Style and Separator nodes appear directly under **LSCherry > Utils** in the menu (see each node's *Menu* line for the exact path).
+> Note: the Separator group ships with the folder name `seperator` and the Ramp Style and Separator nodes appear directly under **LSCherry > Utils** in the menu (see each node's _Menu_ line for the exact path).
 
 ## When to use it
 
@@ -23,8 +23,8 @@ The toolbox layer. Sub-groups: **BNodes** (boolean/logic + small math and attrib
 
 ## BNodes
 
-- [A To B](./A-To-B)
-- [And](./And)
+- [A >= B](./A_GT_B)
+- [AND](./AND)
 - [Background Color](./Background-Color)
 - [Blend Dark](./Blend-Dark)
 - [Blend It](./Blend-It)
@@ -35,15 +35,19 @@ The toolbox layer. Sub-groups: **BNodes** (boolean/logic + small math and attrib
 - [Default Attribute Vector](./Default-Attribute-Vector)
 - [From A To B](./From-A-To-B)
 - [Limit Color Value](./Limit-Color-Value)
-- [Nand](./Nand)
-- [Nor](./Nor)
-- [Not](./Not)
-- [Or](./Or)
+- [NAND](./NAND)
+- [NOR](./NOR)
+- [NOT](./NOT)
+- [OR](./OR)
 - [Use Override](./Use-Override)
 - [Value Enhance](./Value-Enhance)
 - [World Color](./World-Color)
-- [Xnor](./Xnor)
-- [Xor](./Xor)
+- [XNOR](./XNOR)
+- [XOR](./XOR)
+
+## Normal
+
+- [Use Default Normal](./Use-Default-Normal)
 
 ## Procedural
 

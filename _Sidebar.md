@@ -116,8 +116,8 @@
 
 ### BNodes
 
-- [A To B](./A-To-B)
-- [And](./And)
+- [A >= B](./A_GT_B)
+- [AND](./AND)
 - [Background Color](./Background-Color)
 - [Blend Dark](./Blend-Dark)
 - [Blend It](./Blend-It)
@@ -128,15 +128,19 @@
 - [Default Attribute Vector](./Default-Attribute-Vector)
 - [From A To B](./From-A-To-B)
 - [Limit Color Value](./Limit-Color-Value)
-- [Nand](./Nand)
-- [Nor](./Nor)
-- [Not](./Not)
-- [Or](./Or)
+- [NAND](./NAND)
+- [NOR](./NOR)
+- [NOT](./NOT)
+- [OR](./OR)
 - [Use Override](./Use-Override)
 - [Value Enhance](./Value-Enhance)
 - [World Color](./World-Color)
-- [Xnor](./Xnor)
-- [Xor](./Xor)
+- [XNOR](./XNOR)
+- [XOR](./XOR)
+
+## Normal
+
+- [Use Default Normal](./Use-Default-Normal)
 
 ### Procedural
 
