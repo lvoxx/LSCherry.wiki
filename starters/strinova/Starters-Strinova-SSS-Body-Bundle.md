@@ -7,6 +7,11 @@ Bundles the body subsurface (SSS) settings into one connection.
 > [!NOTE]
 > Packs the five subsurface ramp colors into a single `SSS Bundle` connection — plug it into the `SSS Bundle` input of `Strinova: Body Starter` (or its resolver).
 
+> [!IMPORTANT]
+> You need to enable Strinova starter pack in LSPotato addon preference to use this feature.
+
+<img src="assets\starters\strinova\SSS-Body-Bundle.png" style="width:100%; border-radius:8px;">
+
 ## Inputs
 
 | Input   | Type         | Default      | Range | Description                                              |

@@ -6,8 +6,16 @@ This wiki page aims to provide guidance on working with nodes in LSCherry and ut
 ## Table of contents
 
 1. [LSCherry Framework document](https://github.com/lvoxx/LSCherry/wiki/LSCherry-Framework)
-2. [Strinova ](https://github.com/lvoxx/LSCherry/wiki/Strinova-starter)
-3. [Migrate Guide](https://github.com/lvoxx/LSCherry/wiki/Migrate-Guide)
+2. [Migrate Guide](https://github.com/lvoxx/LSCherry/wiki/Migrate-Guide)
+3. [Core](./Core)
+4. [Combiner](./Combiner)
+5. [Dev](./Dev)
+6. [Plugin](./Plugin)
+7. [Post-Production](./Post-Production)
+8. [General](./General)
+9. [Starters](./Starters)
+10. [Utils](./Utils)
+11. [VFX](./VFX)
 
 ## Disclaimer
 
