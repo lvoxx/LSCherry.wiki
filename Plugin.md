@@ -4,6 +4,8 @@
 
 Procedural surface patterns and ready-made material presets. 21 nodes grouped into hatching patterns, painted styles, watercolor styles, and physical material surfaces.
 
+# Table of Contents
+
 - [Anisotropic Spherical](./Anisotropic-Spherical)
 - [Brush Set](./Brush-Set)
 - [Brushed Chrome](./Brushed-Chrome)

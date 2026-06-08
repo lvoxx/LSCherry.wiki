@@ -4,6 +4,8 @@
 
 Nodes that blend colors, masks, and shader layers together. Used to layer toon effects onto a base shader or combine lighting data.
 
+# Table of Contents
+
 - [Add Fake Bright Color](./Add-Fake-Bright-Color)
 - [Add Fake Shadow Color](./Add-Fake-Shadow-Color)
 - [Add Transparent](./Add-Transparent)

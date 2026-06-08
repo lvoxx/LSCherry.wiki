@@ -17,7 +17,7 @@ Core toon-shading primitives: the step/threshold calculation, halftone dot patte
 3. Chain effects by routing each node's `Shader` output into the next node's `Shader` input.
 4. Leave `Normal` unconnected to use the geometry normal, or connect a normal map.
 
-## Table of Contents
+# Table of Contents
 
 - [Add Outline From Lightmap](./Add-Outline-From-Lightmap)
 - [Add Outline](./Add-Outline)

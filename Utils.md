@@ -21,6 +21,8 @@ The toolbox layer. Sub-groups: **BNodes** (boolean/logic + small math and attrib
 2. Most Separator nodes take a texture/color and emit several derived channels.
 3. Ramp Style nodes output a style vector that plugs into the matching `* Style` input of `Make Toon` / `Toon3S`.
 
+# Table of Contents
+
 ## BNodes
 
 - [A >= B](./A_GT_B)
