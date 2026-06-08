@@ -142,13 +142,13 @@ In the future, there will be an addon to support global configuration, making it
 
 1. The output name of the previous node will be carried over as the input of the next node.
 
-2. The framework uses
+2. The framework uses belows as the main central shading.
    
    - **Make Toon**
    - **Simple Toon**
    - **Simple Make Toon**
    - **Make Ray**
-   - **Stacked Toon** (the stacked-toon chain: _Stacked Toon Builder → Stack Next Toon → ... → Build Stacked Toon_) as the main central core.
+   - **Stacked Toon** (the stacked-toon chain: _Stacked Toon Builder → Stack Next Toon → ... → Build Stacked Toon_)
 
 3. The flow chain of LSCherry is:
 
