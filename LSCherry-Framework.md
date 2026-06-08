@@ -130,10 +130,14 @@ You can find the Demo project at [Test](https://github.com/lvoxx/LSCherry/tree/m
 
 # Core Structure
 
-The core of LSCherry lies in Make Toon (Eevee) and Ray Toon (Cycles). All its main operations revolve around one of these nodes, except for nodes specifically designated for transparency, emission, or special cores. The main processing flow of LSCherry is single-threaded, accompanied by its associated configurations.
+The core of LSCherry lies in Make Toon (Eevee) and Toon Ray (Cycles). All its main operations revolve around one of these nodes, except for nodes specifically designated for transparency, emission, or special cores. The main processing flow of LSCherry is single-threaded, accompanied by its associated configurations.
 
 It starts with textures (either RGB or procedural). For special game shading, built-in packages will intervene, integrating with the Style Ramp and Global Config. Finally, it combines with post-production to create special effects without relying on core shading mechanics.
 
 ![image](https://github.com/user-attachments/assets/bf26e5f1-4eb9-43e4-b831-d1e0b9ab96a8)
 
 In the future, there will be an addon to support global configuration, making it easier to synchronize shading.
+
+## Node Conventions
+
+1. 
