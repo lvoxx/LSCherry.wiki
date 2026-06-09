@@ -1,14 +1,12 @@
 # Table of contents
 
-1. [Core](./Core)
-2. [Combiner](./Combiner)
-3. [Dev](./Dev)
-4. [Plugin](./Plugin)
-5. [Post-Production](./Post-Production)
-6. [General](./General)
-7. [Starters](./Starters)
-8. [Utils](./Utils)
-9. [VFX](./VFX)
+1. [Make Toon](./Make-Toon)
+2. [Make Ray](./Make-Ray)
+3. [Simple Toon](./Simple-Toon)
+4. [Simple Make Toon](./Simple-Make-Toon)
+5. [Stacked Toon](./Stacked-Toon)
+6. [Global Configuration Loader](./Global-Configuration-Loader)
+7. [Named Properties](./Named-Properties)
 
 ---
 
@@ -143,7 +141,6 @@ In the future, there will be an addon to support global configuration, making it
 1. The output name of the previous node will be carried over as the input of the next node.
 
 2. The framework uses belows as the main central shading.
-   
    - **Make Toon**
    - **Simple Toon**
    - **Simple Make Toon**
