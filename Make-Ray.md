@@ -21,11 +21,9 @@ Inputs are grouped into collapsible panels in the N-panel: **―【CORE】―** 
 
 | Input               | Type         | Default                   | Range        | Description                                                                                                 |
 | ------------------- | ------------ | ------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------- |
-| `―【CORE】―`        | Shader       | —                         | —            | Section separator.                                                                                          |
 | `Base Color`        | Color (RGBA) | (1, 0, 0, 1)              | —            | The surface's lit (fully-illuminated) albedo color.                                                         |
 | `Specular Color`    | Color (RGBA) | (1, 1, 1, 1)              | —            | Color of the specular highlight.                                                                            |
 | `Edge Tint`         | Color (RGBA) | (1, 1, 1, 1)              | —            | Edge / rim color for the metallic look. **Only enabled when `Metal` > 0.**                                  |
-| `―【GENERAL】―`     | Shader       | —                         | —            | Section separator.                                                                                          |
 | `Size`              | Float        | 0.9                       | 0–1 (factor) | Size of the shaded band; larger values enlarge it.                                                          |
 | `Smooth`            | Float        | 0.1                       | 0–1 (factor) | Softness of the transition edge — 0 is a hard toon step, higher feathers it.                                |
 | `Roughness`         | Float        | 0                         | 0–1 (factor) | Microsurface roughness — lower is sharper/glossier, higher is more diffuse.                                 |
