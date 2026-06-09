@@ -25,7 +25,7 @@ The toolbox layer. Sub-groups: **BNodes** (boolean/logic + small math and attrib
 
 ## BNodes
 
-- [A >= B](./A_GT_B)
+- [A >= B](./A-GT-B)
 - [AND](./AND)
 - [Background Color](./Background-Color)
 - [Blend Dark](./Blend-Dark)
