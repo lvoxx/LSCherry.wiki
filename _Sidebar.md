@@ -4,6 +4,16 @@
 - [LSCherry Framework](./LSCherry-Framework)
 - [Migrate Guide](./Migrate-Guide)
 
+## LSCherry Main
+
+- [Make Toon](./Make-Toon)
+- [Make Ray](./Make-Ray)
+- [Simple Toon](./Simple-Toon)
+- [Simple Make Toon](./Simple-Make-Toon)
+- [Stacked Toon](./Stacked-Toon)
+- [Global Configuration Loader](./Global-Configuration-Loader)
+- [Named Properties](./Named-Properties)
+
 ## [Core](./Core)
 
 - [Add Outline From Lightmap](./Add-Outline-From-Lightmap)
@@ -142,7 +152,6 @@
 - [OR](./OR)
 - [Use Override](./Use-Override)
 - [Value Enhance](./Value-Enhance)
-- [World Color](./World-Color)
 - [XNOR](./XNOR)
 - [XOR](./XOR)
 

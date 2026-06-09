@@ -43,7 +43,6 @@ The toolbox layer. Sub-groups: **BNodes** (boolean/logic + small math and attrib
 - [OR](./OR)
 - [Use Override](./Use-Override)
 - [Value Enhance](./Value-Enhance)
-- [World Color](./World-Color)
 - [XNOR](./XNOR)
 - [XOR](./XOR)
 
