@@ -73,11 +73,18 @@ The default Make Toon result, straight out of the box:
 
 <img src="assets\lscherry\Make-Toon_Example.png" style="width:100%; border-radius:8px;">
 
-**Rim Strength**, **Rim Size** and **Rim Smooth** — each varied from the default:
-
 <p align="center">
+
+**Rim Strength** — varied from the default:
+
   <img src="assets\lscherry\Make-Toon_Rim_Strength_Example.png" style="width:32%; border-radius:8px;">
+
+**Rim Size** — varied from the default:
+
   <img src="assets\lscherry\Make-Toon_Rim_Size_Example.png" style="width:32%; border-radius:8px;">
+
+**Rim Smooth** — varied from the default:
+
   <img src="assets\lscherry\Make-Toon_Rim_Smooth_Example.png" style="width:32%; border-radius:8px;">
 </p>
 
