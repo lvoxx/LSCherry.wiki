@@ -117,6 +117,7 @@
 - [Strinova-Skin-Starter](./Starters-Strinova-Skin-Starter)
 - [Strinova-SSS-Body-Bundle](./Starters-Strinova-SSS-Body-Bundle)
 - [Strinova-SSS-Hair-Bundle](./Starters-Strinova-SSS-Hair-Bundle)
+- [Strinova-Weapon-Resolver](./Starters-Strinova-Weapon-Resolver)
 
 ## [Utils](./Utils)
 

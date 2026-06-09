@@ -10,6 +10,8 @@ Wires the standard body texture set into the body shader.
 > [!IMPORTANT]
 > You need to enable Strinova starter pack in LSPotato addon preference to use this feature.
 
+<img src="assets\starters\strinova\Body-Starter.png" style="width:100%; border-radius:8px;">
+
 ## Inputs
 
 | Input                 | Type   | Default | Range | Description                                                             |
