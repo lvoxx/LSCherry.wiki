@@ -27,5 +27,5 @@ This disclaimer emphasizes the educational nature of the project and clarifies t
 ## FAQ
 
 - [Technical Support](./FAQ-Technical-Support)
-- [Security Concert](./FAQ-Security-Concert)
+- [Security Concern](./FAQ-Security-Concern)
 - [Industrial Standard](./FAQ-Industrial-Standard)
