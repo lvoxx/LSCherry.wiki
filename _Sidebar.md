@@ -4,6 +4,12 @@
 - [LSCherry Framework](./LSCherry-Framework)
 - [Migrate Guide](./Migrate-Guide)
 
+### FAQ
+
+- [Technical Support](./FAQ-Technical-Support)
+- [Security Concert](./FAQ-Security-Concert)
+- [Industrial Standard](./FAQ-Industrial-Standard)
+
 ## LSCherry Main
 
 - [Make Toon](./Make-Toon)
